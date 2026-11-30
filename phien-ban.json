@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.14",
-  "date": "2026-11-28",
+  "version": "2.10.15",
+  "date": "2026-11-30",
   "notes": [
-    "Mục Tin nhắn tự hiện tin mới của mọi nhóm Telegram, kể cả nhóm đông người và tin đến lúc app tắt hay mất mạng, không cần bấm vào từng nhóm",
-    "Đọc tin Telegram trên điện thoại thì app bỏ dấu chưa đọc chắc chắn hơn"
+    "Sửa lỗi Zalo trên điện thoại hiện chữ “<font color=…>” trong tin gửi hàng loạt khi tô màu câu có {tag} hoặc các vùng tô màu, in nghiêng chồng lên nhau",
+    "Tên được tag luôn giữ màu xanh của Zalo"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.14.bin",
-  "size": 9720774,
-  "sha256": "66d6c61f3cb14bd4c31848a78141512f9831e5035c471552c278a63245a9a878",
-  "sig": "8mOVoC5xAbo58cFe9lQvrh4aq2iCNkrGLO5AU1srYhSviJEB99FBcl3JZx1COyqAmNsYf-q18ifYg__dR-txCw"
+  "file": "ban/capnhat-2.10.15.bin",
+  "size": 9721650,
+  "sha256": "b60d757946b8d889fae0e068f460188c6a31d88e90caafea3f0fed64079f19bb",
+  "sig": "7v9xvMiHCKl6OZFIGJjd5rHpL9xI9vgfMn5xDVvNNptEEngWLGVppCUIE3t6VRXcSPp4XHmO6_Y4kkwsLzuRAQ"
 }
