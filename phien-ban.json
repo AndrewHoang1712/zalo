@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.18",
+  "version": "2.10.19",
   "date": "2026-11-30",
   "notes": [
-    "Menu trái tách 2 khối nổi bật: Theo dõi tin (xanh dương) và Gửi tin hàng loạt (xanh lá); nút “Soạn tin gửi nhóm” chuyển vào đầu khối Gửi tin",
-    "Mục Tin nhắn: bong bóng tin của mình đổi sang xanh nhạt, chữ tối như Google Chat, đỡ đậm mắt"
+    "Nút “Soạn tin gửi nhóm” đổi sang nền xanh lá nhạt, cùng cỡ với các mục khác cho hài hòa"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.18.bin",
-  "size": 9733150,
-  "sha256": "98d1bdfbc466d88b48d8a45966f1af40aca10344822b95e3f1402039b1b2b6a4",
-  "sig": "V_ugkHuBmoSqfcYYa2I_m12pl08WjtEwqmLlcyxIrt2gkMdVCLujK0f29iPF68heT_bWeeBFYyodiI8ZYehRDg"
+  "file": "ban/capnhat-2.10.19.bin",
+  "size": 9733330,
+  "sha256": "ad8067b1988fefedb2bfebd4ec25522b0d0bf0c0b739e5fa69e387cbf98824ae",
+  "sig": "bZObnaqIVJBWA7Emrs4cn2bs0rKTj3RzAK_3y9RI6joZdOGOyooBJGSktQyoi1CUT7fMhi9WVL1-SC1vzpJKDA"
 }
