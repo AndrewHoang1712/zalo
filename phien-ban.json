@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.20",
-  "date": "2026-11-30",
+  "version": "2.10.21",
+  "date": "2026-12-01",
   "notes": [
-    "Menu trái gọn: bỏ dòng chữ nhỏ dưới các bước gửi, mỗi mục một dòng; 2 khối Theo dõi tin và Gửi tin hàng loạt luôn mở sẵn",
-    "Bỏ nút “Soạn tin gửi nhóm” vì trùng với bước 1 Soạn nội dung"
+    "Sửa lỗi Liên kết WhatsApp không hiện mã QR (“Connection Failure”): WhatsApp vừa đổi phiên bản, app giờ tự lấy phiên bản WhatsApp Web mới nhất mỗi lần kết nối",
+    "Trang Cài đặt gọn hơn: các ô xếp kiểu xếp gạch hết khoảng trống; Tình trạng app và Hướng dẫn chung một hàng, hết thông báo thì Tình trạng app thu còn một dòng"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.20.bin",
-  "size": 9732705,
-  "sha256": "7505f5cc0b420a015cc4bd45477d37abb992b7a0c7965183de5a8ae477438550",
-  "sig": "H2I1tasn4fxSzX-HoQu0vETL5kFDC7wRzsYzaLrdmjmPtQHEPwe_mwF4bjlaEqt2EW8POvu13Ijbdaw7uKtKCg"
+  "file": "ban/capnhat-2.10.21.bin",
+  "size": 9734816,
+  "sha256": "2b5a547ec1c711ddbea31ee0e7f2c9bff443300e49e1e3fa4acd5b886d7b8cf3",
+  "sig": "WfEHHnZ4idKE7rg1E78NDdKp0ra-sCN0bulC0Gg8OIY9DM5cI6M3SLv0jezpSLFxew4k-rij1Ht0ZEIkTqgWAw"
 }
