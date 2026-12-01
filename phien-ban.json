@@ -1,16 +1,17 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.21",
+  "version": "2.10.22",
   "date": "2026-12-01",
   "notes": [
-    "Sửa lỗi Liên kết WhatsApp không hiện mã QR (“Connection Failure”): WhatsApp vừa đổi phiên bản, app giờ tự lấy phiên bản WhatsApp Web mới nhất mỗi lần kết nối",
-    "Trang Cài đặt gọn hơn: các ô xếp kiểu xếp gạch hết khoảng trống; Tình trạng app và Hướng dẫn chung một hàng, hết thông báo thì Tình trạng app thu còn một dòng"
+    "Mục Tin nhắn gọn hơn: đầu danh sách chỉ còn ô tìm, nút lọc hình phễu và nút đọc hết (hai dấu tích kèm số)",
+    "Các nút lọc Chưa đọc, Ghim, Cá nhân, Nhóm gom vào menu của nút phễu; đang lọc thì hiện nhãn nhỏ, bấm để bỏ lọc",
+    "Bỏ chữ Tin nhắn, số cuộc trò chuyện, nút Ctrl K và ô logo trên cột ứng dụng"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.21.bin",
-  "size": 9734816,
-  "sha256": "2b5a547ec1c711ddbea31ee0e7f2c9bff443300e49e1e3fa4acd5b886d7b8cf3",
-  "sig": "WfEHHnZ4idKE7rg1E78NDdKp0ra-sCN0bulC0Gg8OIY9DM5cI6M3SLv0jezpSLFxew4k-rij1Ht0ZEIkTqgWAw"
+  "file": "ban/capnhat-2.10.22.bin",
+  "size": 9736279,
+  "sha256": "33c133bb75fc774724c48b08a4d2b82d03663c3c6665c8284b04911b952b6c3a",
+  "sig": "3OOffNVWLHiu42sflv2yGWz0J1JglwgbOwg54tF8RS1SJFgLtvhAgE62Fc6GMTRvPmZY_yWCa39JReRJgV9BAA"
 }
