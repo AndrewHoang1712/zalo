@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.23",
+  "version": "2.10.24",
   "date": "2026-12-02",
   "notes": [
-    "Tin được sửa trên Telegram, WhatsApp tự cập nhật nội dung mới trong Tin nhắn và Hộp phản hồi, ghi “đã sửa” cạnh giờ",
-    "Nhóm Telegram đông người: tin sửa được cập nhật khi mở khung chat nhóm đó"
+    "Chờ hồi âm: thêm nút “✓ Đã xong tất cả” đánh dấu xong một lần mọi tin đang hiện (theo Đang chờ / Quá hạn và ô tìm)",
+    "Bấm nhầm thì có nút “Hoàn tác” trong 10 giây"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.23.bin",
-  "size": 9737881,
-  "sha256": "0fe63001a673e82aa4955736c88f36218b44851a16237f34c82e0eb66b9539d2",
-  "sig": "m09FcRwR6toiitRpeYoruGeptVhhSChn1WT9LrrBmzAHzAqTd5nHC-DbIPnwgrO778MTnqeHunGddo9XeN_cDg"
+  "file": "ban/capnhat-2.10.24.bin",
+  "size": 9740825,
+  "sha256": "df3b46d6b389a97b911f12f5349a55a3d39226043f105450d8cc4095d58510ea",
+  "sig": "zbpBBjEVQ4J_ogmF3hNrA3n-FoNaaclhhUrWhX55pSK_UkX8BeWbKsMIpRQrMY3wikF7fONNrkGqh4SMK4dnCQ"
 }
