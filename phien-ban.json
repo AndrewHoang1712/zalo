@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.24",
+  "version": "2.10.25",
   "date": "2026-12-02",
   "notes": [
-    "Chờ hồi âm: thêm nút “✓ Đã xong tất cả” đánh dấu xong một lần mọi tin đang hiện (theo Đang chờ / Quá hạn và ô tìm)",
-    "Bấm nhầm thì có nút “Hoàn tác” trong 10 giây"
+    "Tin bị xoá trên Telegram hiện “đã thu hồi” trong khung chat như Zalo",
+    "Tối ưu lưu tin nhắn trên máy"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.24.bin",
-  "size": 9740825,
-  "sha256": "df3b46d6b389a97b911f12f5349a55a3d39226043f105450d8cc4095d58510ea",
-  "sig": "zbpBBjEVQ4J_ogmF3hNrA3n-FoNaaclhhUrWhX55pSK_UkX8BeWbKsMIpRQrMY3wikF7fONNrkGqh4SMK4dnCQ"
+  "file": "ban/capnhat-2.10.25.bin",
+  "size": 9746196,
+  "sha256": "79094e9793b07d207533e0d3c507d6b0936a2835b9e5c8c5ef8e39cd046cc151",
+  "sig": "J6AxSmo8J20vaJdqpKs7bHqCT5z5VKAA9P4UtOyzuX4VXMLwvIm-qDCoNLG-yxHOrZw_qD9j9tE11zUof0unDQ"
 }
