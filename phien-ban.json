@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.29",
+  "version": "2.10.30",
   "date": "2026-12-02",
   "notes": [
-    "Nhóm loại trừ: hiện đúng tên nhóm Telegram / WhatsApp (trước chỉ hiện mã số)"
+    "Nhóm loại trừ: thêm thẻ Telegram / WhatsApp liệt kê đủ các nhóm để tick chọn loại trừ"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.29.bin",
-  "size": 9748625,
-  "sha256": "9b57f81908deb9ca9acc1142374392fcf017078bc91b36b0ccb9d0e0c218432b",
-  "sig": "QBKSzr8THLFUZRz-jaEDJa__MXSZznlO1dWaLemDZhcvqp3WtzYdQXh9ZolgQ7OHc22jLYmUiul2F--dnF59DQ"
+  "file": "ban/capnhat-2.10.30.bin",
+  "size": 9750945,
+  "sha256": "6ae07ea5c6549017fccba38a03656345b59f9e94833548d84fa1d1c4be05931f",
+  "sig": "ZWJRNSNM8-Hxm2eT12Z0VoA5Y3gwxG6PVnnkJSESfA3_WJpWlLUO5BdlRbZv_04gQqyqpUDSRDUo2SXdZqc6AA"
 }
