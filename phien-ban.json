@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.25",
+  "version": "2.10.26",
   "date": "2026-12-02",
   "notes": [
-    "Tin bị xoá trên Telegram hiện “đã thu hồi” trong khung chat như Zalo",
-    "Tối ưu lưu tin nhắn trên máy"
+    "Xuất lịch sử chat: tin đã thu hồi ghi “Tin nhắn đã được thu hồi” như trên Zalo, tin đã ẩn với mình không đưa vào file"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.25.bin",
-  "size": 9746196,
-  "sha256": "79094e9793b07d207533e0d3c507d6b0936a2835b9e5c8c5ef8e39cd046cc151",
-  "sig": "J6AxSmo8J20vaJdqpKs7bHqCT5z5VKAA9P4UtOyzuX4VXMLwvIm-qDCoNLG-yxHOrZw_qD9j9tE11zUof0unDQ"
+  "file": "ban/capnhat-2.10.26.bin",
+  "size": 9747219,
+  "sha256": "d44cf18fd994f0b27c5ad6f892c5188a4ce5668f085bed93f450b2986fc8166a",
+  "sig": "bCyjn30QU9lPhl9l5pNiWzPSd0kSN7nplwSqwvbkxZy1tYWBJIDJ7Fh3qsKw4vekM-sO5VVPiKdk_T4EZh2MBQ"
 }
