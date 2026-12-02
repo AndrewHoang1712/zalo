@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.27",
+  "version": "2.10.28",
   "date": "2026-12-02",
   "notes": [
-    "Các ô tìm kiếm (Tin nhắn, Hộp phản hồi, Chờ hồi âm, chọn nhóm…) có nút ✕ nhỏ ở cuối để xoá nhanh chữ đã gõ, như Zalo"
+    "Tối ưu lưu tin cho các nhóm đã loại trừ"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.27.bin",
-  "size": 9747554,
-  "sha256": "0ab81109a1c2a15de86ab4d09828e01df340c0550fda744f5fe6ed88239a5c24",
-  "sig": "8jpFqC19UNS3hiNXLX6EjrQ296Kcq5g0w3WY0u8IyW5Olm9l9GP-nKM1r8wTJ41z-94gLss2QpwbSBzVAHGWAw"
+  "file": "ban/capnhat-2.10.28.bin",
+  "size": 9747739,
+  "sha256": "1c38d4f9acdd6b7645aac8e20c8737b163a1a0e3fe9aa5acfc11f02a5f47cf58",
+  "sig": "lRy4yVTPx8-OJnMvFj5pWpVmWll7yLyu4NaQGNzEl0BsiYaoPOP9jNRHULKH3ZqLzqUvdFE-Z4gYKRaXDP95BA"
 }
