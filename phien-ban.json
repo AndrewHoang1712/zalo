@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.26",
+  "version": "2.10.27",
   "date": "2026-12-02",
   "notes": [
-    "Xuất lịch sử chat: tin đã thu hồi ghi “Tin nhắn đã được thu hồi” như trên Zalo, tin đã ẩn với mình không đưa vào file"
+    "Các ô tìm kiếm (Tin nhắn, Hộp phản hồi, Chờ hồi âm, chọn nhóm…) có nút ✕ nhỏ ở cuối để xoá nhanh chữ đã gõ, như Zalo"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.26.bin",
-  "size": 9747219,
-  "sha256": "d44cf18fd994f0b27c5ad6f892c5188a4ce5668f085bed93f450b2986fc8166a",
-  "sig": "bCyjn30QU9lPhl9l5pNiWzPSd0kSN7nplwSqwvbkxZy1tYWBJIDJ7Fh3qsKw4vekM-sO5VVPiKdk_T4EZh2MBQ"
+  "file": "ban/capnhat-2.10.27.bin",
+  "size": 9747554,
+  "sha256": "0ab81109a1c2a15de86ab4d09828e01df340c0550fda744f5fe6ed88239a5c24",
+  "sig": "8jpFqC19UNS3hiNXLX6EjrQ296Kcq5g0w3WY0u8IyW5Olm9l9GP-nKM1r8wTJ41z-94gLss2QpwbSBzVAHGWAw"
 }
