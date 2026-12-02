@@ -1,17 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.22",
-  "date": "2026-12-01",
+  "version": "2.10.23",
+  "date": "2026-12-02",
   "notes": [
-    "Mục Tin nhắn gọn hơn: đầu danh sách chỉ còn ô tìm, nút lọc hình phễu và nút đọc hết (hai dấu tích kèm số)",
-    "Các nút lọc Chưa đọc, Ghim, Cá nhân, Nhóm gom vào menu của nút phễu; đang lọc thì hiện nhãn nhỏ, bấm để bỏ lọc",
-    "Bỏ chữ Tin nhắn, số cuộc trò chuyện, nút Ctrl K và ô logo trên cột ứng dụng"
+    "Tin được sửa trên Telegram, WhatsApp tự cập nhật nội dung mới trong Tin nhắn và Hộp phản hồi, ghi “đã sửa” cạnh giờ",
+    "Nhóm Telegram đông người: tin sửa được cập nhật khi mở khung chat nhóm đó"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.22.bin",
-  "size": 9736279,
-  "sha256": "33c133bb75fc774724c48b08a4d2b82d03663c3c6665c8284b04911b952b6c3a",
-  "sig": "3OOffNVWLHiu42sflv2yGWz0J1JglwgbOwg54tF8RS1SJFgLtvhAgE62Fc6GMTRvPmZY_yWCa39JReRJgV9BAA"
+  "file": "ban/capnhat-2.10.23.bin",
+  "size": 9737881,
+  "sha256": "0fe63001a673e82aa4955736c88f36218b44851a16237f34c82e0eb66b9539d2",
+  "sig": "m09FcRwR6toiitRpeYoruGeptVhhSChn1WT9LrrBmzAHzAqTd5nHC-DbIPnwgrO778MTnqeHunGddo9XeN_cDg"
 }
