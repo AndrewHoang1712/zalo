@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.31",
-  "date": "2026-12-02",
+  "version": "2.10.32",
+  "date": "2026-12-03",
   "notes": [
-    "Câu trả lời mẫu: gõ / trong ô soạn tin để chèn nhanh câu hay dùng (bảng giá, số tài khoản, địa chỉ kho…), thêm câu ở Cài đặt",
-    "Chờ hồi âm theo dõi cả tin anh hỏi trên Telegram, WhatsApp; có nút Mở khung chat"
+    "Trang Tổng quan: mở app là thấy khách đang chờ, tin chưa đọc, tin chờ hồi âm, việc cần làm và lượt gửi hàng loạt"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.31.bin",
-  "size": 9760158,
-  "sha256": "2b7b4527a1def0891f2035e754df0da6ebd337c03613bc1bbf9d56fd6112540d",
-  "sig": "DSYa8ebn9Q2Sw6einoHyiTVysfY3dhC4ufKomR1r67VQ7Rkdp2ci4blFIYJdXvRto1KWlYYB5i04GCjdjnQTBA"
+  "file": "ban/capnhat-2.10.32.bin",
+  "size": 9769056,
+  "sha256": "536a88993a7f676a2d5e43ce0ec9ca8c7cfaa427ccd53886fd21d26640c527da",
+  "sig": "MZdgCgo3ZddyZOjCgINAyyOGvcB5QZjF5gYfaqF8xjXjFPaFjGt-APpIm1TdVeAe3B0vL4e7Fx6_apT1vbrSBg"
 }
