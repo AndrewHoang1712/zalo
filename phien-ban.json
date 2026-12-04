@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.36",
+  "version": "2.10.37",
   "date": "2026-12-04",
   "notes": [
-    "Mục Tin nhắn làm giống Zalo PC: danh sách trò chuyện, bong bóng tin, hàng công cụ trên ô nhập, nút @ tag tên"
+    "Tin nhắn: khung chat cố định vừa màn hình, lăn chuột không làm trôi cả trang"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.36.bin",
-  "size": 9779499,
-  "sha256": "d5a8bb9bafefa0efef37265b8989a4677745e8b86fcb21f93f14ebc7d993b492",
-  "sig": "39piGo9U4Af-Ew12HW_duiUCklNPpxPY-i4nbwQrZMjnS5wG6_GJyi_Z273qdyVi9899bcQH55lzZ_xoHgxECw"
+  "file": "ban/capnhat-2.10.37.bin",
+  "size": 9779679,
+  "sha256": "6a35efd20274c5b1763f317a76cc20b952e2e8acb063a7e2ad0762a1ef562e48",
+  "sig": "PuxBZ7R5HPWDb6j2qS9sDczB4pcpWuRCVrKmk2_iCFPu8USBua-0w_ugwGDcyoVnftj84-3zBAeYoZWSwZbQBA"
 }
