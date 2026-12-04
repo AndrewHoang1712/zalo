@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.35",
+  "version": "2.10.36",
   "date": "2026-12-04",
   "notes": [
-    "Tin nhắn: tự lấy lại tin riêng Zalo đến lúc app tắt (cả My Documents)",
-    "Nhận đủ tin chuyển tiếp Zalo gửi dạng gói phụ"
+    "Mục Tin nhắn làm giống Zalo PC: danh sách trò chuyện, bong bóng tin, hàng công cụ trên ô nhập, nút @ tag tên"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.35.bin",
-  "size": 9775837,
-  "sha256": "366d2e73f26421fe4d1ec8026c66d462a3943ae0c2359cf5fa457690bf8dc40c",
-  "sig": "6hXUL6nN75PXQU40YFqN26SBXvtQ2gX7LB4mr4dapRIzh1OJTbFJoH-t6IRoCrRAKB6LRiWHOisYgXArjLoLDQ"
+  "file": "ban/capnhat-2.10.36.bin",
+  "size": 9779499,
+  "sha256": "d5a8bb9bafefa0efef37265b8989a4677745e8b86fcb21f93f14ebc7d993b492",
+  "sig": "39piGo9U4Af-Ew12HW_duiUCklNPpxPY-i4nbwQrZMjnS5wG6_GJyi_Z273qdyVi9899bcQH55lzZ_xoHgxECw"
 }
