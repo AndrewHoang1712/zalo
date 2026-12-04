@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.37",
+  "version": "2.10.38",
   "date": "2026-12-04",
   "notes": [
-    "Tin nhắn: khung chat cố định vừa màn hình, lăn chuột không làm trôi cả trang"
+    "Tin nhắn: sửa lỗi tin cuối bị ô soạn tin che, không xem hết được"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.37.bin",
-  "size": 9779679,
-  "sha256": "6a35efd20274c5b1763f317a76cc20b952e2e8acb063a7e2ad0762a1ef562e48",
-  "sig": "PuxBZ7R5HPWDb6j2qS9sDczB4pcpWuRCVrKmk2_iCFPu8USBua-0w_ugwGDcyoVnftj84-3zBAeYoZWSwZbQBA"
+  "file": "ban/capnhat-2.10.38.bin",
+  "size": 9780319,
+  "sha256": "390ee226519da9305c742037d24a893db69a903da2a969138c4fdebfdb8ccbc0",
+  "sig": "QzNLv2T0nHkKGk7WKitoqX231ANzjYWfR8Rad-8SKs-GqWhjOGYhW2pD7qfaFepJwgaZ1hUeQXI1ZIS6-2bXCQ"
 }
