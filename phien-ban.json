@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.33",
-  "date": "2026-12-03",
+  "version": "2.10.34",
+  "date": "2026-12-04",
   "notes": [
-    "Menu trái: Tổng quan và Hệ thống có nền màu nhẹ như 2 khối chính"
+    "Tối ưu lưu ảnh trong tin nhắn",
+    "Ảnh anh đã xoá trên Zalo lúc app tắt: mở khung chat app tự bỏ đi; ảnh không còn tải được hiện ghi chú thay vì ảnh vỡ"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.33.bin",
-  "size": 9769303,
-  "sha256": "1bb1c9dcc1a8df653c0158502dddea12755ca0f66c91d263ec2700de4824eb1c",
-  "sig": "RiT1a5mAMBukV1AHYbK9_fsGAzQH7R42WmesYoKxG92pth1xWWXshBzQifQJk1chGSpBjig4dEsDbTuad_9QBA"
+  "file": "ban/capnhat-2.10.34.bin",
+  "size": 9774832,
+  "sha256": "aa2e8a98060a6948d87eb3eb79ad5cd0a2512bfed6f2024cb95abe71eb951e41",
+  "sig": "PIL56kfppNx3cJogPxROOBZ0cIiu7Z3J8MfI0C6NP2H2eBXYS55fCQ5LdS4VjzNOtIbF3dN2MWw8Nbcw598tBg"
 }
