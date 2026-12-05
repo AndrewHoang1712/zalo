@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.38",
-  "date": "2026-12-04",
+  "version": "2.10.39",
+  "date": "2026-12-05",
   "notes": [
-    "Tin nhắn: sửa lỗi tin cuối bị ô soạn tin che, không xem hết được"
+    "Giao diện tối giản đợt 1: 1 màu chính, icon đơn sắc, menu trái gọn (Soạn & gửi có thanh 3 bước)",
+    "Nút tài khoản ở góc phải: trạng thái kênh, bản quyền, Đăng xuất"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.38.bin",
-  "size": 9780319,
-  "sha256": "390ee226519da9305c742037d24a893db69a903da2a969138c4fdebfdb8ccbc0",
-  "sig": "QzNLv2T0nHkKGk7WKitoqX231ANzjYWfR8Rad-8SKs-GqWhjOGYhW2pD7qfaFepJwgaZ1hUeQXI1ZIS6-2bXCQ"
+  "file": "ban/capnhat-2.10.39.bin",
+  "size": 9786107,
+  "sha256": "a7f6905232b9014d0d4b914750bd0f6c40f7f2d2a172018cf3b0d39059f8f0e2",
+  "sig": "Sk3zG5npI4Vedkeb1PTrYdzVo0uGUsOimQQ3zRWhzUf_U0mSqlyE4C5FXRIFRUx4tWIWDjpOfpDZA9tdPdzwBw"
 }
