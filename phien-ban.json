@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.44",
+  "version": "2.10.45",
   "date": "2026-12-05",
   "notes": [
-    "Menu trái không tự thu gọn khi vào Tin nhắn, chỉ thu gọn khi anh/chị bấm nút"
+    "Thêm mục Công cụ → Báo giá: mở web báo giá (hoặc trang hay dùng) ngay trong app, không cần mở tab trình duyệt"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.44.bin",
-  "size": 9794430,
-  "sha256": "cf689ea4a6fa00a9477f8761708df6ef926ae3b6943b69597d164e05f161b9a6",
-  "sig": "HQgD1d2pD2nA5DsYqYg6Brf9rW8CVtcm-wNEInqcDx_0ZpsnBv3Vi7UTONAzerjxf5J-MI20j_0zJzU_74ncBQ"
+  "file": "ban/capnhat-2.10.45.bin",
+  "size": 9796228,
+  "sha256": "977cef74d174a69953d5ff0e29d632e5d2938964bd1676a618ca1ad80ad7de2f",
+  "sig": "RIwBMpkop3eWAnN6u3gcUXMNZrFA7ZiJy1qCOuBDAEb_RtCRmdXmnW-hgMsTovtlR_gbG8SjmqOwxwnvejfDCQ"
 }
