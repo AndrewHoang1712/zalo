@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.42",
+  "version": "2.10.43",
   "date": "2026-12-05",
   "notes": [
-    "Sửa lỗi mục Tin nhắn hiển thị sai: danh sách bị bóp hẹp, khung chat trống"
+    "Tình trạng app không còn báo lỗi khi mạng chập chờn (app tự thử lại)",
+    "Kiểm tra & gửi gọn hơn trên màn hẹp"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.42.bin",
-  "size": 9794612,
-  "sha256": "c36b6498f96a3be05e660f77a81052d128794f0940e2a3ddacdd1b27a9357638",
-  "sig": "lG5_EsP5uINH-HHk9Ke8uFVEbESXM-DLcxlWlAv1Ybn-xRkHq_6NZb8Hw41AqsLufe5V-0jsJhVg8-rk-2cgCQ"
+  "file": "ban/capnhat-2.10.43.bin",
+  "size": 9794111,
+  "sha256": "7eb5cf321f30cc66df8b967254e13ff3100dc6b5fe6a2b5755c0c24783620e74",
+  "sig": "ThCRFbf9TLuzpwHjhD7jFDMXUE12QveFo9c7cS5Rs9NEupXbMSA9a1g5p3TYhC-EF0aQJCePcQIlHjmx4nCSDw"
 }
