@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.45",
+  "version": "2.10.46",
   "date": "2026-12-05",
   "notes": [
-    "Thêm mục Công cụ → Báo giá: mở web báo giá (hoặc trang hay dùng) ngay trong app, không cần mở tab trình duyệt"
+    "Công cụ: thêm được nhiều trang web (báo giá, mail công ty, trang quản lý đơn…), mỗi trang một mục ở menu",
+    "Mail (Gmail, Outlook…) và trang không cho mở trong app thì mở ở cửa sổ riêng gọn"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.45.bin",
-  "size": 9796228,
-  "sha256": "977cef74d174a69953d5ff0e29d632e5d2938964bd1676a618ca1ad80ad7de2f",
-  "sig": "RIwBMpkop3eWAnN6u3gcUXMNZrFA7ZiJy1qCOuBDAEb_RtCRmdXmnW-hgMsTovtlR_gbG8SjmqOwxwnvejfDCQ"
+  "file": "ban/capnhat-2.10.46.bin",
+  "size": 9800549,
+  "sha256": "5e2b4669a48d05f96b2faf9dad8a18eb611a9df9550045dc7512e92bbfbf1f02",
+  "sig": "ptHAzgJLJk_k3QICBrmO5kCjh6yxx989dXFT3hVzbnQbZUjTdOWaYCximih3agQwUkjtOI-XI8pojFG91eewCQ"
 }
