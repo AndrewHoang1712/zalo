@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.43",
+  "version": "2.10.44",
   "date": "2026-12-05",
   "notes": [
-    "Tình trạng app không còn báo lỗi khi mạng chập chờn (app tự thử lại)",
-    "Kiểm tra & gửi gọn hơn trên màn hẹp"
+    "Menu trái không tự thu gọn khi vào Tin nhắn, chỉ thu gọn khi anh/chị bấm nút"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.43.bin",
-  "size": 9794111,
-  "sha256": "7eb5cf321f30cc66df8b967254e13ff3100dc6b5fe6a2b5755c0c24783620e74",
-  "sig": "ThCRFbf9TLuzpwHjhD7jFDMXUE12QveFo9c7cS5Rs9NEupXbMSA9a1g5p3TYhC-EF0aQJCePcQIlHjmx4nCSDw"
+  "file": "ban/capnhat-2.10.44.bin",
+  "size": 9794430,
+  "sha256": "cf689ea4a6fa00a9477f8761708df6ef926ae3b6943b69597d164e05f161b9a6",
+  "sig": "HQgD1d2pD2nA5DsYqYg6Brf9rW8CVtcm-wNEInqcDx_0ZpsnBv3Vi7UTONAzerjxf5J-MI20j_0zJzU_74ncBQ"
 }
