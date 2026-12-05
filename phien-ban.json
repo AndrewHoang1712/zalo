@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.48",
+  "version": "2.10.49",
   "date": "2026-12-05",
   "notes": [
-    "Công cụ: trang không cho mở trong app (Nhanh.vn, mail…) mở ở cửa sổ riêng đặt khít đúng khung của app",
-    "Thêm nút Căn lại vừa khung khi đã kéo app sang chỗ khác"
+    "Công cụ: chuyển mục khác rồi quay lại, trang web vẫn giữ nguyên, không tải lại",
+    "Cửa sổ riêng (Nhanh.vn, mail…) luôn mở khít đúng khung app"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.48.bin",
-  "size": 9802213,
-  "sha256": "634cd8fc918448420594671dfb90731ab8daf1c38e2b01f94043925174bd3111",
-  "sig": "iCNniBUOsyIhjna5VIL3Uqjk8goKgPtroGoZ3Eq-h3y91ZhzZor_fVSOc-tJ-MmVYNb-RBySKH1ksUddw0fOAw"
+  "file": "ban/capnhat-2.10.49.bin",
+  "size": 9803534,
+  "sha256": "5525525c817d4b0ddf9ceb02483579cf3ce52869f3988e0f1117dd7993a75c88",
+  "sig": "JYyZrrhsyy_8kY7oIuoKyWZdTkvIUsCgYiDkvIkAC5nWlKZk2KunkfYfuFYbFiWHAxgAe7bl09COWFsJ2Tw9BA"
 }
