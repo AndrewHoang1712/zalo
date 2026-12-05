@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.40",
+  "version": "2.10.41",
   "date": "2026-12-05",
   "notes": [
-    "Giao diện tối giản đợt 2: Tin nhắn gọn 2 cột, thẻ Zalo/Telegram/WhatsApp trên danh sách, nút ⋮ gom thao tác",
-    "Cài đặt chia 6 nhóm ở cột trái, nút bấm không còn tràn khung"
+    "Giao diện tối giản đợt 3: Tổng quan thêm nút + Thêm việc, Hộp phản hồi gọn (thanh lọc 1 hàng, mỗi thẻ 2 tin mới nhất)",
+    "Tổng hợp nhóm, Trợ lý ghi nhớ: bản mới nhất mở sẵn, bản cũ gập lại; Soạn nội dung có nút Tiếp theo"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.40.bin",
-  "size": 9788672,
-  "sha256": "72e03d7c6c23477f9c26c3a4bf417c4a29b9d809bf9f0fda8f96b3b1e6319be9",
-  "sig": "qIkbLMvvZMQS09B13MNMzrwiOPCz9PyR32KXTEGUn-tkVLqVwOZx9iLw_HW5d59u4HJCs83RWTLjMXwFl5grBQ"
+  "file": "ban/capnhat-2.10.41.bin",
+  "size": 9794262,
+  "sha256": "9707211e98d3555d09d090ee8a6676703ed2f593391d039760ff6b95564657de",
+  "sig": "AUlWSihVG24MdPqaZbSs4QvseRTzYROpbVvNg8aRyjMKU--9dpTbE9FNqRCAFZaZlSjyl0rgZdVEMa4zuiv-BA"
 }
