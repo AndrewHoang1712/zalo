@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.46",
+  "version": "2.10.47",
   "date": "2026-12-05",
   "notes": [
-    "Công cụ: thêm được nhiều trang web (báo giá, mail công ty, trang quản lý đơn…), mỗi trang một mục ở menu",
-    "Mail (Gmail, Outlook…) và trang không cho mở trong app thì mở ở cửa sổ riêng gọn"
+    "Công cụ: tự gợi ý mở cửa sổ riêng cho Nhanh.vn và các trang không cho mở trong app"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.46.bin",
-  "size": 9800549,
-  "sha256": "5e2b4669a48d05f96b2faf9dad8a18eb611a9df9550045dc7512e92bbfbf1f02",
-  "sig": "ptHAzgJLJk_k3QICBrmO5kCjh6yxx989dXFT3hVzbnQbZUjTdOWaYCximih3agQwUkjtOI-XI8pojFG91eewCQ"
+  "file": "ban/capnhat-2.10.47.bin",
+  "size": 9801295,
+  "sha256": "929e5a2c66cdd51a3958a9d4cbbbbe8b8c900f4b2da968c8e8fd47206b327f16",
+  "sig": "v9vlz0WItS6m9ksXpIMFYT03kgluPqPSwTQpoLXKgcx-HdAb6Q7aVM2_WIdOz62DKOcZn8j32BZO0qWsgH_1Dg"
 }
