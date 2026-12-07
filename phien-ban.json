@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.51",
+  "version": "2.10.52",
   "date": "2026-12-07",
   "notes": [
-    "Tin nhắn hiện dòng thông báo nhóm như Zalo: thêm / rời nhóm, đổi tên nhóm, phó nhóm…",
-    "Tin cũ Zalo không còn giữ thì hiện ô “Tin nhắn · xem trên Zalo” thay vì bỏ trống"
+    "Thêm ô Chi phí AI (Claude) trong Cài đặt → Trợ lý & AI: tổng token và tiền đã dùng hôm nay, tháng này, từ trước tới nay, chia theo việc"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.51.bin",
-  "size": 9805734,
-  "sha256": "0262a9afe8f55f769e591e7ea9c417a8d747ce03377c1d7584ae627845b9b336",
-  "sig": "ukZbdb_yybuGgxBuFOHhfYnK_TszX7zH8yGN7zynRKg8ulw4ALm9p3JM9CSCVA9sDU9JbVauLadoaBS64v11Bg"
+  "file": "ban/capnhat-2.10.52.bin",
+  "size": 9813185,
+  "sha256": "373ea190ca7165ca2505c3f0765ec53a09213f6a69734a2d6a4b103bbd926a1a",
+  "sig": "XiqD0U9-FGrtK1mlkxMWMv_1ufi7P1KY32k77mHsIBrhBtROolDaoiJL-uQ_RzFAEsiL-rPbDPug8yKsgP0xBw"
 }
