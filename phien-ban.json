@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.50",
+  "version": "2.10.51",
   "date": "2026-12-07",
   "notes": [
-    "Sửa lỗi Tin nhắn thiếu tin cũ của nhóm Zalo, ảnh cũ hiện \"xem trên Zalo\": app lấy tiếp tin ở kho tin cũ của Zalo"
+    "Tin nhắn hiện dòng thông báo nhóm như Zalo: thêm / rời nhóm, đổi tên nhóm, phó nhóm…",
+    "Tin cũ Zalo không còn giữ thì hiện ô “Tin nhắn · xem trên Zalo” thay vì bỏ trống"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.50.bin",
-  "size": 9804416,
-  "sha256": "78728b2a33e44deb0184be9e5b044aebe401542b91e2fb12a3385c12205b58dd",
-  "sig": "_PwBI8pczeDHJsIRYf2WdeoaeB0G-cA-qgL4YA2u0nFVMzw-yYed1FhxAYQTNT4E8LJ4Mb9ce5L9qODQ7X8xDw"
+  "file": "ban/capnhat-2.10.51.bin",
+  "size": 9805734,
+  "sha256": "0262a9afe8f55f769e591e7ea9c417a8d747ce03377c1d7584ae627845b9b336",
+  "sig": "ukZbdb_yybuGgxBuFOHhfYnK_TszX7zH8yGN7zynRKg8ulw4ALm9p3JM9CSCVA9sDU9JbVauLadoaBS64v11Bg"
 }
