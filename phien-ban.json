@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.52",
-  "date": "2026-12-07",
+  "version": "2.10.53",
+  "date": "2026-12-08",
   "notes": [
-    "Thêm ô Chi phí AI (Claude) trong Cài đặt → Trợ lý & AI: tổng token và tiền đã dùng hôm nay, tháng này, từ trước tới nay, chia theo việc"
+    "Đổi phông chữ sang Segoe UI Variable / Segoe UI của Windows cho rõ, nét hơn"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.52.bin",
-  "size": 9813185,
-  "sha256": "373ea190ca7165ca2505c3f0765ec53a09213f6a69734a2d6a4b103bbd926a1a",
-  "sig": "XiqD0U9-FGrtK1mlkxMWMv_1ufi7P1KY32k77mHsIBrhBtROolDaoiJL-uQ_RzFAEsiL-rPbDPug8yKsgP0xBw"
+  "file": "ban/capnhat-2.10.53.bin",
+  "size": 9813054,
+  "sha256": "5d82f7f92f25ee9d346f466f6cc92adc7ceb0d750fc98149027cf734fbee77e2",
+  "sig": "pOr8TF5PrPoilfBa5lLHthpMeSu-4KpfdavE2lmU0CIbyDgZTvji799ij62eRXvElDLkxGYEk4P0TXME48_pAg"
 }
