@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.58",
+  "version": "2.10.59",
   "date": "2026-12-08",
   "notes": [
-    "Tin nhắn: kéo mép danh sách cuộc trò chuyện để đổi độ rộng như Telegram, app nhớ độ rộng"
+    "Cột Thông tin hội thoại kéo đổi độ rộng được như danh sách",
+    "Sửa lỗi độ rộng đã kéo không được nhớ khi mở lại app"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.58.bin",
-  "size": 10265307,
-  "sha256": "80234e852e6c97bb57477ce067b9b72ccac75ce71766f0c1e294e9275930ea14",
-  "sig": "KUYca6z_ipqL3P2qOMj5Dcf4g2n8KfFuoBt3SXG-hxtTe52coIcNVCzIGZPcVhs7Y06-AkWlz_7OKLSZ9BsFDw"
+  "file": "ban/capnhat-2.10.59.bin",
+  "size": 10266517,
+  "sha256": "6f27bf63d966aa1d68d6b24c95df5862f853e1cb06b19670442b23ca64c6b5f7",
+  "sig": "LSqD-fHpNpQwj89_s-kKPHxVAWXXDhZKFUq9xgaGj8SxEK4IiqHtL5SEZTJtejVVYWbIbzHvyKPbs6QIpf9vBA"
 }
