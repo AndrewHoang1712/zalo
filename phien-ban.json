@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.54",
+  "version": "2.10.55",
   "date": "2026-12-08",
   "notes": [
-    "Đổi phông chữ sang Inter, đóng gói sẵn trong app, đủ dấu tiếng Việt"
+    "Tin nhắn hiện ảnh sticker Zalo thay cho chữ [Sticker], cả các sticker cũ"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.54.bin",
-  "size": 10261533,
-  "sha256": "733b86f3dae61604af697ac314255c6f81b81aed1cc5ed5419de973a77702395",
-  "sig": "Pz5gBWX0mrimrgyrfjxmrKFESGoIg_YcIlKKA4_oKab0VkXEDYLjFcUq3ovEjNg5nBn32lc-nEGWtUxBJ41_Cw"
+  "file": "ban/capnhat-2.10.55.bin",
+  "size": 10263481,
+  "sha256": "7cd1a76ec7a7447841d682a39b2840a013f55edf537c3c4bce32cfbec0715de5",
+  "sig": "-xCJKjmv1Bo1nfA8gHh0bgchOZYc8a6M-cL03YkfRU-sKE1GxRlfnYjg2H82OOOr4TvJuSDUkkuRsYVSQX1WAg"
 }
