@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.59",
+  "version": "2.10.60",
   "date": "2026-12-08",
   "notes": [
-    "Cột Thông tin hội thoại kéo đổi độ rộng được như danh sách",
-    "Sửa lỗi độ rộng đã kéo không được nhớ khi mở lại app"
+    "Tin nhắn: bấm vào trích dẫn trong tin trả lời để nhảy tới tin gốc, tự tải tin cũ nếu chưa hiện"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.59.bin",
-  "size": 10266517,
-  "sha256": "6f27bf63d966aa1d68d6b24c95df5862f853e1cb06b19670442b23ca64c6b5f7",
-  "sig": "LSqD-fHpNpQwj89_s-kKPHxVAWXXDhZKFUq9xgaGj8SxEK4IiqHtL5SEZTJtejVVYWbIbzHvyKPbs6QIpf9vBA"
+  "file": "ban/capnhat-2.10.60.bin",
+  "size": 10267038,
+  "sha256": "ab44db9a9fc9ca1ab3f972810849ca0eed66430b19c778dd718cf04f07f4b6c4",
+  "sig": "8b0uluCeqrOQyjKXqk1jRoTISBswx6q6q0bZ1P08Y4-8mvET14W5sTLu0a73jO2TIEbSo95g3w_nna_7yvLYCQ"
 }
