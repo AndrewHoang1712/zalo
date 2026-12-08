@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.56",
+  "version": "2.10.57",
   "date": "2026-12-08",
   "notes": [
-    "Tin nhắn: thêm tuỳ chọn Ẩn xem trước tin nhắn cho từng cuộc trò chuyện (chuột phải → Ẩn xem trước)"
+    "Telegram, WhatsApp: gửi file kèm chữ thì gom thành 1 tin (chữ làm chú thích dưới file) như app gốc",
+    "Khung chat hiện chú thích đi kèm file"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.56.bin",
-  "size": 10264434,
-  "sha256": "09130060395a8151fab0dc03f00203eec9b9442087becce4b80989ed8d9aaa10",
-  "sig": "XEemUK4Ljmf4HosiJpgVB-azPHgB1OoBcZx4oeRYjMTue2j-ONC9NT6d0SgUlFjDqiPTDTlMx3Dt8F2CktVyBQ"
+  "file": "ban/capnhat-2.10.57.bin",
+  "size": 10264667,
+  "sha256": "6f832822830ab87109729c0e7262397da532d80a119b6753887f83fc72a461ff",
+  "sig": "KWxyS3JrWHoNbhd2kdjvQ-3PLzZAyFh7kOp6QMvR1OQJmmfC29mxHPBFC4i0x2doewLDLPSImKm3K7HBNN-MDA"
 }
