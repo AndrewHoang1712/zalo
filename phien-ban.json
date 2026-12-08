@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.53",
+  "version": "2.10.54",
   "date": "2026-12-08",
   "notes": [
-    "Đổi phông chữ sang Segoe UI Variable / Segoe UI của Windows cho rõ, nét hơn"
+    "Đổi phông chữ sang Inter, đóng gói sẵn trong app, đủ dấu tiếng Việt"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.53.bin",
-  "size": 9813054,
-  "sha256": "5d82f7f92f25ee9d346f466f6cc92adc7ceb0d750fc98149027cf734fbee77e2",
-  "sig": "pOr8TF5PrPoilfBa5lLHthpMeSu-4KpfdavE2lmU0CIbyDgZTvji799ij62eRXvElDLkxGYEk4P0TXME48_pAg"
+  "file": "ban/capnhat-2.10.54.bin",
+  "size": 10261533,
+  "sha256": "733b86f3dae61604af697ac314255c6f81b81aed1cc5ed5419de973a77702395",
+  "sig": "Pz5gBWX0mrimrgyrfjxmrKFESGoIg_YcIlKKA4_oKab0VkXEDYLjFcUq3ovEjNg5nBn32lc-nEGWtUxBJ41_Cw"
 }
