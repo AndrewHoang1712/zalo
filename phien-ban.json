@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.57",
+  "version": "2.10.58",
   "date": "2026-12-08",
   "notes": [
-    "Telegram, WhatsApp: gửi file kèm chữ thì gom thành 1 tin (chữ làm chú thích dưới file) như app gốc",
-    "Khung chat hiện chú thích đi kèm file"
+    "Tin nhắn: kéo mép danh sách cuộc trò chuyện để đổi độ rộng như Telegram, app nhớ độ rộng"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.57.bin",
-  "size": 10264667,
-  "sha256": "6f832822830ab87109729c0e7262397da532d80a119b6753887f83fc72a461ff",
-  "sig": "KWxyS3JrWHoNbhd2kdjvQ-3PLzZAyFh7kOp6QMvR1OQJmmfC29mxHPBFC4i0x2doewLDLPSImKm3K7HBNN-MDA"
+  "file": "ban/capnhat-2.10.58.bin",
+  "size": 10265307,
+  "sha256": "80234e852e6c97bb57477ce067b9b72ccac75ce71766f0c1e294e9275930ea14",
+  "sig": "KUYca6z_ipqL3P2qOMj5Dcf4g2n8KfFuoBt3SXG-hxtTe52coIcNVCzIGZPcVhs7Y06-AkWlz_7OKLSZ9BsFDw"
 }
