@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.64",
+  "version": "2.10.65",
   "date": "2026-12-09",
   "notes": [
-    "Tin WhatsApp tag mình hiện @tên mình tô đậm như WhatsApp, tin cũ bị mất tag được gắn lại",
-    "Ô chat tự viết hoa chữ cái đầu tiên"
+    "Xem trước file Word, Excel, PDF trong tin nhắn ngay trong app (nút Xem), không cần tải về"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.64.bin",
-  "size": 10284726,
-  "sha256": "106de1633004afeb26e6bd1084a03d949d348582192dccea12df7b4406bc60a9",
-  "sig": "9MqMnD_dSIEftGN2-AY1CJJhZIu-rHoqnJ0fZv8SSfHVYhXxYifMG4MSBsBe8vZlVW_-H10hEsLhZkB0vyrDAA"
+  "file": "ban/capnhat-2.10.65.bin",
+  "size": 18143458,
+  "sha256": "e64e2d2123220a2bf8e5d478396396715657f39f93dece3235e8e863bf509797",
+  "sig": "dWZ82dR39ahbiTHHGNqLZUbHvfkSH-Z0D_k6EWtdl80Uca13_IcEi2EsvfYCV1S3NxDBmgQiGaB9nAcHKaXXCA"
 }
