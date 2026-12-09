@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.60",
-  "date": "2026-12-08",
+  "version": "2.10.61",
+  "date": "2026-12-09",
   "notes": [
-    "Tin nhắn: bấm vào trích dẫn trong tin trả lời để nhảy tới tin gốc, tự tải tin cũ nếu chưa hiện"
+    "Đọc tin Zalo trên app thì Zalo PC và điện thoại cũng hết số chưa đọc (tắt / bật ở nút ⋮ trong Tin nhắn)"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.60.bin",
-  "size": 10267038,
-  "sha256": "ab44db9a9fc9ca1ab3f972810849ca0eed66430b19c778dd718cf04f07f4b6c4",
-  "sig": "8b0uluCeqrOQyjKXqk1jRoTISBswx6q6q0bZ1P08Y4-8mvET14W5sTLu0a73jO2TIEbSo95g3w_nna_7yvLYCQ"
+  "file": "ban/capnhat-2.10.61.bin",
+  "size": 10269117,
+  "sha256": "52489a0e2122a29f90d354c6817bf6188be5d5790f212c3209ba97aee86286de",
+  "sig": "NoNrv8aaRdWvAmfOuYhz_ojCj-RZLnpF9dJdI7UT-Hpz1qA9mU-u85z9xbvZhyuu-0kDzVkjpYon3OPP_lLwAA"
 }
