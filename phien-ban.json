@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.61",
+  "version": "2.10.62",
   "date": "2026-12-09",
   "notes": [
-    "Đọc tin Zalo trên app thì Zalo PC và điện thoại cũng hết số chưa đọc (tắt / bật ở nút ⋮ trong Tin nhắn)"
+    "Tin chữ của mình đã thu hồi có nút Chỉnh sửa lại như Zalo: chữ cũ quay về ô nhắn để sửa rồi gửi lại"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.61.bin",
-  "size": 10269117,
-  "sha256": "52489a0e2122a29f90d354c6817bf6188be5d5790f212c3209ba97aee86286de",
-  "sig": "NoNrv8aaRdWvAmfOuYhz_ojCj-RZLnpF9dJdI7UT-Hpz1qA9mU-u85z9xbvZhyuu-0kDzVkjpYon3OPP_lLwAA"
+  "file": "ban/capnhat-2.10.62.bin",
+  "size": 10268999,
+  "sha256": "f96ac8da12bde26025871f3df7e5da414ab9654421331ee4e8e8e894c9c935c2",
+  "sig": "-AU5ImKeLK88uiZIlYHkulh7-9dA-_xO1KlXDEQus1JxWq-RrTnnBWrqBHv2Vm3o-lv4ZIKV8-TcTzbYZKVeCw"
 }
