@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.63",
+  "version": "2.10.64",
   "date": "2026-12-09",
   "notes": [
-    "Khoá màn hình bằng mã PIN 4 số: nút ổ khoá trên cùng hoặc Ctrl + L, app vẫn chạy nền khi khoá; hẹn tự khoá trong Cài đặt → Hệ thống",
-    "Tin WhatsApp có tag hiện đúng tên người được tag thay vì dãy số"
+    "Tin WhatsApp tag mình hiện @tên mình tô đậm như WhatsApp, tin cũ bị mất tag được gắn lại",
+    "Ô chat tự viết hoa chữ cái đầu tiên"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.63.bin",
-  "size": 10281406,
-  "sha256": "d12281bb02e56ce218d6ec251c30f021683717af5b933197351a13bba7ffc3a0",
-  "sig": "iISauAdUylSsVr-0iyM1Pfqes6FlOUSGwOBNqA6pUVuF5twto-30eRwRD0hh8ANvkO8Gr94THqKPa-vlKdoLCQ"
+  "file": "ban/capnhat-2.10.64.bin",
+  "size": 10284726,
+  "sha256": "106de1633004afeb26e6bd1084a03d949d348582192dccea12df7b4406bc60a9",
+  "sig": "9MqMnD_dSIEftGN2-AY1CJJhZIu-rHoqnJ0fZv8SSfHVYhXxYifMG4MSBsBe8vZlVW_-H10hEsLhZkB0vyrDAA"
 }
