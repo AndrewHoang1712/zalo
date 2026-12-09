@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.66",
+  "version": "2.10.67",
   "date": "2026-12-09",
   "notes": [
-    "Ảnh Zalo gửi cùng lúc gom thành một khung lưới như trên Zalo",
-    "Ảnh tải lỗi thì tự thử lại (khi gửi nhiều ảnh một lúc Zalo chưa xử lý kịp), vẫn lỗi thì bấm để thử lại"
+    "Trong nhóm bấm tên hoặc ảnh đại diện người nhắn để nhắn riêng với người đó"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.66.bin",
-  "size": 18144816,
-  "sha256": "124450fc44e998d6a22eb4a0124d67d556f42aaf303d62d6049954af0f7fddd0",
-  "sig": "i6FW_tqrHZ5el7r2o-QhAZB0diZdEcrm90NhWN47N8S2GfgxqKho00b_WVRudYgNH9FcTXPER67BQ53eN_r3Bg"
+  "file": "ban/capnhat-2.10.67.bin",
+  "size": 18145676,
+  "sha256": "5bf3018574a0a5f0fe0a7d3f0ac664af4a100dfe2c03bb2e3ef4201d8af10c1b",
+  "sig": "0patw8RDHaZp15oEgRSyrIL8Tf32a9jv-WokrjQuvirPg1EYwOFkQCRiUjLr1JqxLaFj0lZrYbmu34jjj1ZcAA"
 }
