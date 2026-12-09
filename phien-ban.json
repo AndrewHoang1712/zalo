@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.65",
+  "version": "2.10.66",
   "date": "2026-12-09",
   "notes": [
-    "Xem trước file Word, Excel, PDF trong tin nhắn ngay trong app (nút Xem), không cần tải về"
+    "Ảnh Zalo gửi cùng lúc gom thành một khung lưới như trên Zalo",
+    "Ảnh tải lỗi thì tự thử lại (khi gửi nhiều ảnh một lúc Zalo chưa xử lý kịp), vẫn lỗi thì bấm để thử lại"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.65.bin",
-  "size": 18143458,
-  "sha256": "e64e2d2123220a2bf8e5d478396396715657f39f93dece3235e8e863bf509797",
-  "sig": "dWZ82dR39ahbiTHHGNqLZUbHvfkSH-Z0D_k6EWtdl80Uca13_IcEi2EsvfYCV1S3NxDBmgQiGaB9nAcHKaXXCA"
+  "file": "ban/capnhat-2.10.66.bin",
+  "size": 18144816,
+  "sha256": "124450fc44e998d6a22eb4a0124d67d556f42aaf303d62d6049954af0f7fddd0",
+  "sig": "i6FW_tqrHZ5el7r2o-QhAZB0diZdEcrm90NhWN47N8S2GfgxqKho00b_WVRudYgNH9FcTXPER67BQ53eN_r3Bg"
 }
