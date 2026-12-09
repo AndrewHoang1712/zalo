@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.62",
+  "version": "2.10.63",
   "date": "2026-12-09",
   "notes": [
-    "Tin chữ của mình đã thu hồi có nút Chỉnh sửa lại như Zalo: chữ cũ quay về ô nhắn để sửa rồi gửi lại"
+    "Khoá màn hình bằng mã PIN 4 số: nút ổ khoá trên cùng hoặc Ctrl + L, app vẫn chạy nền khi khoá; hẹn tự khoá trong Cài đặt → Hệ thống",
+    "Tin WhatsApp có tag hiện đúng tên người được tag thay vì dãy số"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.62.bin",
-  "size": 10268999,
-  "sha256": "f96ac8da12bde26025871f3df7e5da414ab9654421331ee4e8e8e894c9c935c2",
-  "sig": "-AU5ImKeLK88uiZIlYHkulh7-9dA-_xO1KlXDEQus1JxWq-RrTnnBWrqBHv2Vm3o-lv4ZIKV8-TcTzbYZKVeCw"
+  "file": "ban/capnhat-2.10.63.bin",
+  "size": 10281406,
+  "sha256": "d12281bb02e56ce218d6ec251c30f021683717af5b933197351a13bba7ffc3a0",
+  "sig": "iISauAdUylSsVr-0iyM1Pfqes6FlOUSGwOBNqA6pUVuF5twto-30eRwRD0hh8ANvkO8Gr94THqKPa-vlKdoLCQ"
 }
