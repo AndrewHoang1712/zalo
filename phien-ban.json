@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.72",
+  "version": "2.10.73",
   "date": "2026-12-10",
   "notes": [
-    "Cột chi tiết bên phải khung Tin nhắn có ô Hỏi AI: hỏi và tìm tin ngay trong cuộc trò chuyện đang mở",
-    "Tin đã thu hồi không còn hiện ở Chờ hồi âm"
+    "Sửa WhatsApp, Telegram không tự kết nối lại sau khi mở app hoặc cập nhật",
+    "Nhóm Telegram đã rời tự biến khỏi Tin nhắn và Hộp phản hồi"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.72.bin",
-  "size": 18163569,
-  "sha256": "b8d239361129359d76c9fbb004f7ee8bde429ac967090ff5c810ee5b3ef43553",
-  "sig": "aaP46zP5vHx6W7hW2NTmYxMYoTT7a3AGsqayaAp7cO5nN6RPhFOFLzg9grEd85vxxLhNMk9lSPbueNakTqmkDQ"
+  "file": "ban/capnhat-2.10.73.bin",
+  "size": 18165059,
+  "sha256": "71df766fe8813f872e8915d85c5fb0fe0eafc145d47dd239bf1ca36c96fe9597",
+  "sig": "GTYARW51sK8K9jywMN54BQM4JWWuCTw_-7jf_W_L0tK9vlF_5v2HZx-i4hcXtNtx8yiDPukIf4-bdG2VgLJ6CA"
 }
