@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.79",
+  "version": "2.10.80",
   "date": "2026-12-10",
   "notes": [
-    "Trong nhóm Zalo hiện ảnh đại diện người nhắn như Zalo"
+    "Xem ảnh to chuyển được sang ảnh khác: mũi tên hai bên, phím ← →, vuốt ngang"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.79.bin",
-  "size": 18166920,
-  "sha256": "fb10973a8b4e643ce3a172bca02e009ef12648aa624872f0efe0542b3a794008",
-  "sig": "Eb-uMCaWY01AWjTh_i4ZJkqxDAWXj7j-rH7t1JZnI2rY0tuak1zbruOQffPfHcsLH8_NfH25x_hcvOov3cH-BQ"
+  "file": "ban/capnhat-2.10.80.bin",
+  "size": 18165831,
+  "sha256": "019e83cfbbd5a20e06eda7aeb4394cee1c0b00bf1652150b25285e140a272a19",
+  "sig": "3zpshei35y3pMHw1wunrBa1sgMUKjGdJ-a4mmrE2NGz_czSoTwASRA_iEo8A1dcGEqFQdAFeP0KxFKZiZBh9Aw"
 }
