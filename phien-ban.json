@@ -1,17 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.78",
+  "version": "2.10.79",
   "date": "2026-12-10",
   "notes": [
-    "WhatsApp, Telegram dùng giống Zalo hơn: gõ @ hiện đủ thành viên nhóm để tag",
-    "Đọc trên app thì WhatsApp, Telegram cũng báo đã xem, hết số chưa đọc",
-    "Tin Telegram có tag được tô đậm như Zalo"
+    "Trong nhóm Zalo hiện ảnh đại diện người nhắn như Zalo"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.78.bin",
-  "size": 18166779,
-  "sha256": "c3158db5ce22795115a10590db4c8166b7f85df42437ab7ccbee763d47b01c17",
-  "sig": "M8ELfzBaCaWlp9BN9g-qGVEfZckTE38sdBL8fuiTTjtfLmzCOQ5v_606rPijm_m9NgMgL2KbUWg-zfWd4Ia2BA"
+  "file": "ban/capnhat-2.10.79.bin",
+  "size": 18166920,
+  "sha256": "fb10973a8b4e643ce3a172bca02e009ef12648aa624872f0efe0542b3a794008",
+  "sig": "Eb-uMCaWY01AWjTh_i4ZJkqxDAWXj7j-rH7t1JZnI2rY0tuak1zbruOQffPfHcsLH8_NfH25x_hcvOov3cH-BQ"
 }
