@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.69",
+  "version": "2.10.70",
   "date": "2026-12-10",
   "notes": [
-    "Mục mới Hỏi AI tìm tin: hỏi bằng lời thường để tìm lại tin cũ, link, ảnh, file ở mọi nhóm Zalo, WhatsApp, Telegram; bấm vào kết quả để mở đúng tin"
+    "Hỏi AI tìm tin chọn được AI: Haiku (nhanh, rẻ) hoặc Sonnet (thông minh hơn), ở góc trên trang"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.69.bin",
-  "size": 18154610,
-  "sha256": "fa5f461b20d9985a6639f496a8a50f9022627b5eb9a25a10626994c97345dd56",
-  "sig": "_lF53w8ul0LCF_TFu_vKiWA-8aKPNNvm502VLfReYLroVbT-HoM47W5cJGggh0lMHz-S9a3z023mvewvHAw9CQ"
+  "file": "ban/capnhat-2.10.70.bin",
+  "size": 18156205,
+  "sha256": "9b70b8e4e8e59baca983b7ca50e33625a7ff30f6164bd049d6990a375c49b70d",
+  "sig": "wnvbV9SfGvCWxwmu9CoPw_S4BPQTNNlaStWf6ci6jnDfWzaL9vGrulPXvmP5KLYteHd4BDlA7mfDta0beLbZDA"
 }
