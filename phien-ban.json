@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.68",
+  "version": "2.10.69",
   "date": "2026-12-10",
   "notes": [
-    "Sửa ô tìm kiếm khung Tin nhắn bị chồng 2 viền khi bấm vào"
+    "Mục mới Hỏi AI tìm tin: hỏi bằng lời thường để tìm lại tin cũ, link, ảnh, file ở mọi nhóm Zalo, WhatsApp, Telegram; bấm vào kết quả để mở đúng tin"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.68.bin",
-  "size": 18143154,
-  "sha256": "b469988d01e0129c2278099839218bdd7cc967730516bcd9f65d25beb16e1584",
-  "sig": "2oLf_aAnZpHGvRLWTZZtKWgEopsP1y0gOd-99rSpeqvdo4LtcRQjC6WBgLvvMP7I9Ch6xHGPqYL6T4HfzKIEDw"
+  "file": "ban/capnhat-2.10.69.bin",
+  "size": 18154610,
+  "sha256": "fa5f461b20d9985a6639f496a8a50f9022627b5eb9a25a10626994c97345dd56",
+  "sig": "_lF53w8ul0LCF_TFu_vKiWA-8aKPNNvm502VLfReYLroVbT-HoM47W5cJGggh0lMHz-S9a3z023mvewvHAw9CQ"
 }
