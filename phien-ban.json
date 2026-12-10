@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.67",
-  "date": "2026-12-09",
+  "version": "2.10.68",
+  "date": "2026-12-10",
   "notes": [
-    "Trong nhóm bấm tên hoặc ảnh đại diện người nhắn để nhắn riêng với người đó"
+    "Sửa ô tìm kiếm khung Tin nhắn bị chồng 2 viền khi bấm vào"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.67.bin",
-  "size": 18145676,
-  "sha256": "5bf3018574a0a5f0fe0a7d3f0ac664af4a100dfe2c03bb2e3ef4201d8af10c1b",
-  "sig": "0patw8RDHaZp15oEgRSyrIL8Tf32a9jv-WokrjQuvirPg1EYwOFkQCRiUjLr1JqxLaFj0lZrYbmu34jjj1ZcAA"
+  "file": "ban/capnhat-2.10.68.bin",
+  "size": 18143154,
+  "sha256": "b469988d01e0129c2278099839218bdd7cc967730516bcd9f65d25beb16e1584",
+  "sig": "2oLf_aAnZpHGvRLWTZZtKWgEopsP1y0gOd-99rSpeqvdo4LtcRQjC6WBgLvvMP7I9Ch6xHGPqYL6T4HfzKIEDw"
 }
