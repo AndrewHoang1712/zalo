@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.74",
+  "version": "2.10.75",
   "date": "2026-12-10",
   "notes": [
-    "Nhóm Zalo đã rời, bị mời ra hoặc giải tán tự biến khỏi Tin nhắn, Hộp phản hồi và danh sách nhóm"
+    "Chuột phải vào cuộc trò chuyện → Xoá khỏi app: bỏ nhóm đã rời hoặc không cần nữa",
+    "Nhóm Telegram đã rời được dọn chắc hơn, 10 phút kiểm tra một lần"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.74.bin",
-  "size": 18166152,
-  "sha256": "1dd945af662e06640d2a85132362f6e291c68056802d6788af6a60e37ff0166c",
-  "sig": "s70l5tnUwTLQUczfiQXVmkY31F9QUpS9pjvAv54GIemW1hKKj11xRVaHaaXdgiczkog7QQ668MERu7RvSK77CQ"
+  "file": "ban/capnhat-2.10.75.bin",
+  "size": 18168215,
+  "sha256": "4c9153e5f42b95030b32ec5ce573482b2e11f4c61f088316ca12fadc09968741",
+  "sig": "zFFweNcRTsCvyVoOCZVKkk-ODcISG-rQjlIabIiy3vEWyDp4hNTdEU7jG_mnj0s0i94WqC7TyF7-Ahjnrfz1CA"
 }
