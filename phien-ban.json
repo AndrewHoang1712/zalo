@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.70",
+  "version": "2.10.71",
   "date": "2026-12-10",
   "notes": [
-    "Hỏi AI tìm tin chọn được AI: Haiku (nhanh, rẻ) hoặc Sonnet (thông minh hơn), ở góc trên trang"
+    "Hỏi AI tìm tin chọn được phạm vi: chỉ tìm trong một hoặc nhiều nhóm / người"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.70.bin",
-  "size": 18156205,
-  "sha256": "9b70b8e4e8e59baca983b7ca50e33625a7ff30f6164bd049d6990a375c49b70d",
-  "sig": "wnvbV9SfGvCWxwmu9CoPw_S4BPQTNNlaStWf6ci6jnDfWzaL9vGrulPXvmP5KLYteHd4BDlA7mfDta0beLbZDA"
+  "file": "ban/capnhat-2.10.71.bin",
+  "size": 18159721,
+  "sha256": "349ffbdb0c2f0aa7f09baff0879c36e26bb644779e7b8a045ae144b4eafb93a6",
+  "sig": "5fICB6Emump2QfUPfMtJPYCUkQTJW_gcGVYRxsvzUDxD1Gx7y2gGJFIMM49O3jgFsFamrj7LNXh1vytASYy7Cg"
 }
