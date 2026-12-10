@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.76",
+  "version": "2.10.77",
   "date": "2026-12-10",
   "notes": [
-    "Đổi tên app thành TH-Flow – Trợ lý công việc (dữ liệu và cách dùng giữ nguyên)"
+    "Tin WhatsApp, Telegram mình gửi có tag thì tên được tag tô đậm như Zalo"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.76.bin",
-  "size": 18168263,
-  "sha256": "d8947f73a661a13e54002b2b926f7c9b3337df09a1210257202c0f6d403eab38",
-  "sig": "RPdGk0xJ9-c6vk5POx89qJnMGqbVzRiDEYnvjjevO5k9qlbILf8rSllL3h5fv2uM2vLvI0JhNChGlyMpoaTBAA"
+  "file": "ban/capnhat-2.10.77.bin",
+  "size": 18166333,
+  "sha256": "afa111b9b465fdffffeec5b3aa5cd4148232d91a648991f8808174cc1c61aa86",
+  "sig": "i5qnhc3wAIx7_qzBOhIzoPBYLqYgsRPE9ZB-k3sJowOSJcEWRGNlM8A99A-vjzeodVM8KS7_AD4pkGzJT-lzCQ"
 }
