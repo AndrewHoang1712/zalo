@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.73",
+  "version": "2.10.74",
   "date": "2026-12-10",
   "notes": [
-    "Sửa WhatsApp, Telegram không tự kết nối lại sau khi mở app hoặc cập nhật",
-    "Nhóm Telegram đã rời tự biến khỏi Tin nhắn và Hộp phản hồi"
+    "Nhóm Zalo đã rời, bị mời ra hoặc giải tán tự biến khỏi Tin nhắn, Hộp phản hồi và danh sách nhóm"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.73.bin",
-  "size": 18165059,
-  "sha256": "71df766fe8813f872e8915d85c5fb0fe0eafc145d47dd239bf1ca36c96fe9597",
-  "sig": "GTYARW51sK8K9jywMN54BQM4JWWuCTw_-7jf_W_L0tK9vlF_5v2HZx-i4hcXtNtx8yiDPukIf4-bdG2VgLJ6CA"
+  "file": "ban/capnhat-2.10.74.bin",
+  "size": 18166152,
+  "sha256": "1dd945af662e06640d2a85132362f6e291c68056802d6788af6a60e37ff0166c",
+  "sig": "s70l5tnUwTLQUczfiQXVmkY31F9QUpS9pjvAv54GIemW1hKKj11xRVaHaaXdgiczkog7QQ668MERu7RvSK77CQ"
 }
