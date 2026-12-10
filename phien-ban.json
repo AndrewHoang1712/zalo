@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.75",
+  "version": "2.10.76",
   "date": "2026-12-10",
   "notes": [
-    "Chuột phải vào cuộc trò chuyện → Xoá khỏi app: bỏ nhóm đã rời hoặc không cần nữa",
-    "Nhóm Telegram đã rời được dọn chắc hơn, 10 phút kiểm tra một lần"
+    "Đổi tên app thành TH-Flow – Trợ lý công việc (dữ liệu và cách dùng giữ nguyên)"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.75.bin",
-  "size": 18168215,
-  "sha256": "4c9153e5f42b95030b32ec5ce573482b2e11f4c61f088316ca12fadc09968741",
-  "sig": "zFFweNcRTsCvyVoOCZVKkk-ODcISG-rQjlIabIiy3vEWyDp4hNTdEU7jG_mnj0s0i94WqC7TyF7-Ahjnrfz1CA"
+  "file": "ban/capnhat-2.10.76.bin",
+  "size": 18168263,
+  "sha256": "d8947f73a661a13e54002b2b926f7c9b3337df09a1210257202c0f6d403eab38",
+  "sig": "RPdGk0xJ9-c6vk5POx89qJnMGqbVzRiDEYnvjjevO5k9qlbILf8rSllL3h5fv2uM2vLvI0JhNChGlyMpoaTBAA"
 }
