@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.82",
+  "version": "2.10.83",
   "date": "2026-12-11",
   "notes": [
-    "Gõ @ trong nhóm WhatsApp hiện tên người thay vì số điện thoại, người chưa rõ tên xếp cuối"
+    "Sửa được tin đã gửi trên WhatsApp (trong 15 phút) và Telegram: chuột phải vào tin → Sửa tin",
+    "Tag WhatsApp chỉ có số điện thoại: tự lấy tên nếu số đó là bạn Zalo, hoặc bấm vào @+84… để tự đặt tên"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.82.bin",
-  "size": 18169742,
-  "sha256": "ac16670e7a3f8c7bb57d4e359b8ed3bca041db825d992d08e6231332f171f9e2",
-  "sig": "SXUGTCDB76tJiljyrYWFNnHk7zraUQd0LWvTJM_uhYtU5SoAU4wB65YHuM_vk3H-G4nm1p1uSpPrdg0PtvqRAQ"
+  "file": "ban/capnhat-2.10.83.bin",
+  "size": 18176379,
+  "sha256": "329bb3d9af3398e94cd20fc12a7e19e2318b16bbb5e35ae55527f52ad7cc543a",
+  "sig": "IbUXSRIF-q8lnMwb7BtUNu5PirQ02Ug2PjUSZzrF3R62KCC4ZIPGoHJl4xlmeRwA5f0ozcJV5qW_LtD5qPeyCQ"
 }
