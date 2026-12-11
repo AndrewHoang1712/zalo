@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.81",
-  "date": "2026-12-10",
+  "version": "2.10.82",
+  "date": "2026-12-11",
   "notes": [
-    "WhatsApp, Telegram hiện ảnh đại diện như Zalo: ở danh sách, tin riêng và người nhắn trong nhóm"
+    "Gõ @ trong nhóm WhatsApp hiện tên người thay vì số điện thoại, người chưa rõ tên xếp cuối"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.81.bin",
-  "size": 18168940,
-  "sha256": "782d1969d0d20850f78605938c77f2159a56feb001d69dbef229c17e4dffef62",
-  "sig": "OAYvUNpKSEuuLmdJMS60n1-3xdxuvo1nqzyhqjm7KH2xr9Eopr5cWNY4lVqZ_DQmZsgCc3jHP1oJQ7WmXxxeAA"
+  "file": "ban/capnhat-2.10.82.bin",
+  "size": 18169742,
+  "sha256": "ac16670e7a3f8c7bb57d4e359b8ed3bca041db825d992d08e6231332f171f9e2",
+  "sig": "SXUGTCDB76tJiljyrYWFNnHk7zraUQd0LWvTJM_uhYtU5SoAU4wB65YHuM_vk3H-G4nm1p1uSpPrdg0PtvqRAQ"
 }
