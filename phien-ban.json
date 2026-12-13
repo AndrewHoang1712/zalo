@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.83",
-  "date": "2026-12-11",
+  "version": "2.10.84",
+  "date": "2026-12-13",
   "notes": [
-    "Sửa được tin đã gửi trên WhatsApp (trong 15 phút) và Telegram: chuột phải vào tin → Sửa tin",
-    "Tag WhatsApp chỉ có số điện thoại: tự lấy tên nếu số đó là bạn Zalo, hoặc bấm vào @+84… để tự đặt tên"
+    "Tra tồn kho nhanh (mặc định tắt, bật ở Cài đặt → Dữ liệu → Tra tồn kho): mã hàng trong tin nhắn bấm vào là xem tồn từng kho, có ô tra mã ở cột bên phải"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.83.bin",
-  "size": 18176379,
-  "sha256": "329bb3d9af3398e94cd20fc12a7e19e2318b16bbb5e35ae55527f52ad7cc543a",
-  "sig": "IbUXSRIF-q8lnMwb7BtUNu5PirQ02Ug2PjUSZzrF3R62KCC4ZIPGoHJl4xlmeRwA5f0ozcJV5qW_LtD5qPeyCQ"
+  "file": "ban/capnhat-2.10.84.bin",
+  "size": 18187051,
+  "sha256": "df5e5ad106478b7761fd6b0c55ab6f91500aab8ee4f4d57940c96bba1789325a",
+  "sig": "T0JfI-W1QwMGQcu7RHYI1Hw6E90IwblK9cZrGFeTL1Bo77S1aQATQ17YxHB_eYOX_QJGvjiGRAMCc6wT9p7lCg"
 }
