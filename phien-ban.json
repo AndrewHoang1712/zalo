@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.84",
+  "version": "2.10.85",
   "date": "2026-12-13",
   "notes": [
-    "Tra tồn kho nhanh (mặc định tắt, bật ở Cài đặt → Dữ liệu → Tra tồn kho): mã hàng trong tin nhắn bấm vào là xem tồn từng kho, có ô tra mã ở cột bên phải"
+    "Tra tồn kho đọc được Sheet có cột tồn đặt tên khác (vd Tổng cộng)"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.84.bin",
-  "size": 18187051,
-  "sha256": "df5e5ad106478b7761fd6b0c55ab6f91500aab8ee4f4d57940c96bba1789325a",
-  "sig": "T0JfI-W1QwMGQcu7RHYI1Hw6E90IwblK9cZrGFeTL1Bo77S1aQATQ17YxHB_eYOX_QJGvjiGRAMCc6wT9p7lCg"
+  "file": "ban/capnhat-2.10.85.bin",
+  "size": 18186904,
+  "sha256": "4d92e9e273e90fa1a8abd9524faa2efcbe0b7b20dfa2a58b1e18e49ecf36d834",
+  "sig": "I-iR2Wz0eryIZisYbowTPxPai0ONeI07Bfpn7p6tOPKL0s0bj2KPO5xM_BQlzoIn5dIPpsPKnGOJUImanBWTAA"
 }
