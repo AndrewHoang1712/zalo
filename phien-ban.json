@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.85",
+  "version": "2.10.86",
   "date": "2026-12-13",
   "notes": [
-    "Tra tồn kho đọc được Sheet có cột tồn đặt tên khác (vd Tổng cộng)"
+    "Ô Tra tồn kho gõ tới đâu hiện tới đó, không cần bấm Tra; kết quả gọn một dòng mỗi mã"
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.85.bin",
-  "size": 18186904,
-  "sha256": "4d92e9e273e90fa1a8abd9524faa2efcbe0b7b20dfa2a58b1e18e49ecf36d834",
-  "sig": "I-iR2Wz0eryIZisYbowTPxPai0ONeI07Bfpn7p6tOPKL0s0bj2KPO5xM_BQlzoIn5dIPpsPKnGOJUImanBWTAA"
+  "file": "ban/capnhat-2.10.86.bin",
+  "size": 18189472,
+  "sha256": "baba6414ad8d672383eb034d26a4d58295e09ab3ccb023774d8ca0f729ed9af1",
+  "sig": "e3QLEboRDbaFAfkUViiXwwetRc4Gz8EY0cOO_Izzjn7G0NIcU9NORSF3KeLnA6mPtiXAnw90-i_-rrKnlRdYBg"
 }
