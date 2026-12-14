@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.89",
+  "version": "2.10.90",
   "date": "2026-12-14",
   "notes": [
-    "Tra tồn kho: không còn báo thiếu mã khi Sheet tồn kho đang cập nhật dở; gõ mã chưa thấy thì app tự đọc lại Sheet."
+    "Tin gửi link trên Zalo hiện thẻ xem trước (tiêu đề, tên trang) như Zalo — bấm vào là mở link."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.89.bin",
-  "size": 18191573,
-  "sha256": "f1257f22b1f66932c38845b982267e0eb2a271123a198c21a4f85bb8b2407c8b",
-  "sig": "qqXRLqk_963YJBdI-bBouUX-lZK0xu1jTg5cosoY7LuLH4zQlaKapX6JZj8vUhlVjXSR7oe_HNBZw0sbiztbAA"
+  "file": "ban/capnhat-2.10.90.bin",
+  "size": 18190916,
+  "sha256": "c53456f99df90cccdcf45697cfcf3dd4b41cd169b5c564f1292336f803cd5c53",
+  "sig": "AqNtCrRKHg-Q9iaodG65fBePJpBepxhdZc2s7iA0GFOX6ZFbP-LkUeMd_lsfC_twJFY3C4vENria_RH02maJDg"
 }
