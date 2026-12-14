@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.90",
+  "version": "2.10.91",
   "date": "2026-12-14",
   "notes": [
-    "Tin gửi link trên Zalo hiện thẻ xem trước (tiêu đề, tên trang) như Zalo — bấm vào là mở link."
+    "WhatsApp: bỏ dòng \"[Tin nhắn]\" thừa (do ghim tin, giữ tin…); tag trong tin được trả lời hiện tên thay vì số."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.90.bin",
-  "size": 18190916,
-  "sha256": "c53456f99df90cccdcf45697cfcf3dd4b41cd169b5c564f1292336f803cd5c53",
-  "sig": "AqNtCrRKHg-Q9iaodG65fBePJpBepxhdZc2s7iA0GFOX6ZFbP-LkUeMd_lsfC_twJFY3C4vENria_RH02maJDg"
+  "file": "ban/capnhat-2.10.91.bin",
+  "size": 18191307,
+  "sha256": "1ef985f1ae79270c794e04892e5203d1a458d08155e961b6f0b209c47897d3e5",
+  "sig": "FJaLYIi30K0fgQCauIC8YeLMalbNUoBRegAD0ZLu6EsNY0kbczaGT9tPPFfGDDgpMm4HcB2fmThKX5AyI1P9Bw"
 }
