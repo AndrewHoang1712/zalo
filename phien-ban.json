@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.87",
+  "version": "2.10.88",
   "date": "2026-12-14",
   "notes": [
-    "Tin nhắn Zalo từ người lạ (không phải bạn bè) tự vào mục Khác, có nhãn Người lạ như Zalo"
+    "Báo khi có người thả cảm xúc (tim, like…) vào tin mình gửi trên Zalo, WhatsApp, Telegram — bấm thông báo mở đúng hội thoại."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.87.bin",
-  "size": 18189779,
-  "sha256": "320688e8be3418ce001ca00d7c12e2855af28cf6474c018efc17b3201d3ed722",
-  "sig": "g19lrg9e2XZZpqGUrgvLFvC5MmtjmGqDM7mteI6x5D897QVKJOayLTiKe8W_VR8waceW8V5xnBP9GlH0DVXKAg"
+  "file": "ban/capnhat-2.10.88.bin",
+  "size": 18192897,
+  "sha256": "61a2687df6bfd5ca407a4d5d606ec566934424a6c6c15acaffb231b1491c3339",
+  "sig": "MqKeLLzLHhvqh5NogLs7L2Idnn7J9Yia72x39z3F0bsR2464iYuApv8grgZWqYz6489MnJ7P6TP16s6461cyCA"
 }
