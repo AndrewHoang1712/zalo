@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.91",
+  "version": "2.10.92",
   "date": "2026-12-14",
   "notes": [
-    "WhatsApp: bỏ dòng \"[Tin nhắn]\" thừa (do ghim tin, giữ tin…); tag trong tin được trả lời hiện tên thay vì số."
+    "WhatsApp nhắn riêng: một người không còn bị tách thành 2 hộp chat; các hộp đã tách tự gộp lại."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.91.bin",
-  "size": 18191307,
-  "sha256": "1ef985f1ae79270c794e04892e5203d1a458d08155e961b6f0b209c47897d3e5",
-  "sig": "FJaLYIi30K0fgQCauIC8YeLMalbNUoBRegAD0ZLu6EsNY0kbczaGT9tPPFfGDDgpMm4HcB2fmThKX5AyI1P9Bw"
+  "file": "ban/capnhat-2.10.92.bin",
+  "size": 18189740,
+  "sha256": "c9884a30c6104463161bc5d20cee4dac9597fa893f6ddbe14d676574eb844c78",
+  "sig": "_3fqo6waAhZoumH3IgUJl0E1mIFz2YXnx10iyuhmEFh68wiWOF-dMuw7dDHgFKbFtr10bAA3IWZ-UEi5B8uAAg"
 }
