@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.92",
+  "version": "2.10.93",
   "date": "2026-12-14",
   "notes": [
-    "WhatsApp nhắn riêng: một người không còn bị tách thành 2 hộp chat; các hộp đã tách tự gộp lại."
+    "Dấu nhỏ ở góc ảnh đại diện có màu theo ứng dụng: Zalo xanh dương, Telegram xanh trời, WhatsApp xanh lá — dễ nhận biết hơn."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.92.bin",
-  "size": 18189740,
-  "sha256": "c9884a30c6104463161bc5d20cee4dac9597fa893f6ddbe14d676574eb844c78",
-  "sig": "_3fqo6waAhZoumH3IgUJl0E1mIFz2YXnx10iyuhmEFh68wiWOF-dMuw7dDHgFKbFtr10bAA3IWZ-UEi5B8uAAg"
+  "file": "ban/capnhat-2.10.93.bin",
+  "size": 18189557,
+  "sha256": "9ad0d1b13f52408d05719a9ba50a37ef3cc0cb69ca265ac48e85eef9c1a068bc",
+  "sig": "IkjuAjRT5DJbMVubi-DATqwFUe302Pj1SROaqL62v8wCMmntX3aJH-01SsYYYufmbqOdfG8LyXZxuNqeKGSXAA"
 }
