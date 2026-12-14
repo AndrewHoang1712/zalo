@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.88",
+  "version": "2.10.89",
   "date": "2026-12-14",
   "notes": [
-    "Báo khi có người thả cảm xúc (tim, like…) vào tin mình gửi trên Zalo, WhatsApp, Telegram — bấm thông báo mở đúng hội thoại."
+    "Tra tồn kho: không còn báo thiếu mã khi Sheet tồn kho đang cập nhật dở; gõ mã chưa thấy thì app tự đọc lại Sheet."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.88.bin",
-  "size": 18192897,
-  "sha256": "61a2687df6bfd5ca407a4d5d606ec566934424a6c6c15acaffb231b1491c3339",
-  "sig": "MqKeLLzLHhvqh5NogLs7L2Idnn7J9Yia72x39z3F0bsR2464iYuApv8grgZWqYz6489MnJ7P6TP16s6461cyCA"
+  "file": "ban/capnhat-2.10.89.bin",
+  "size": 18191573,
+  "sha256": "f1257f22b1f66932c38845b982267e0eb2a271123a198c21a4f85bb8b2407c8b",
+  "sig": "qqXRLqk_963YJBdI-bBouUX-lZK0xu1jTg5cosoY7LuLH4zQlaKapX6JZj8vUhlVjXSR7oe_HNBZw0sbiztbAA"
 }
