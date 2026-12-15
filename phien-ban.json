@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.95",
-  "date": "2026-12-14",
+  "version": "2.10.96",
+  "date": "2026-12-15",
   "notes": [
-    "Xem trước file HTML (báo cáo, dashboard) ngay trong app — bấm Xem là mở, không cần tải về."
+    "Bấm Xem file HTML (báo cáo, dashboard) là mở ở tab trình duyệt mới."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.95.bin",
-  "size": 18191520,
-  "sha256": "e9a64db3d1dc275446724b361045208165b533affac95abf481e4f3c87fef3da",
-  "sig": "vwTzYAWI9XOA18U7lYEuChniB15MFcXHIs_v82m6euygdZgEbcSDpHQUzvHcnShEoFUlEAztlh1V78aQuMLtCA"
+  "file": "ban/capnhat-2.10.96.bin",
+  "size": 18193906,
+  "sha256": "e8471a870fa8568276c29423499db04e653173394140ba9c15877fee090e2f38",
+  "sig": "K1KOXTDGbxh8e2SgwbAduunB1J94ohaCvvg2r6Ljsdaa64BSry3wk_JH4xPSfqd591a5l0a4OyZ5SISEgs79BQ"
 }
