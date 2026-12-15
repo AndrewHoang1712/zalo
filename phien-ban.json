@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.96",
+  "version": "2.10.97",
   "date": "2026-12-15",
   "notes": [
-    "Bấm Xem file HTML (báo cáo, dashboard) là mở ở tab trình duyệt mới."
+    "Tự gửi báo lỗi cho tác giả để sửa nhanh hơn — chỉ nội dung lỗi, không gửi tin nhắn hay dữ liệu khách; tắt được trong Cài đặt.",
+    "Zalo báo bận (Retry limit) lúc đọc nhóm tắt thông báo: app tự thử lại, không hiện lỗi nữa."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.96.bin",
-  "size": 18193906,
-  "sha256": "e8471a870fa8568276c29423499db04e653173394140ba9c15877fee090e2f38",
-  "sig": "K1KOXTDGbxh8e2SgwbAduunB1J94ohaCvvg2r6Ljsdaa64BSry3wk_JH4xPSfqd591a5l0a4OyZ5SISEgs79BQ"
+  "file": "ban/capnhat-2.10.97.bin",
+  "size": 18198809,
+  "sha256": "41057a5e2774761ed2d7f81a993ad8c0e6fd3f809e46641254ba9645cf4c86d3",
+  "sig": "ZPxsSkLNOSfFbdJXHdf_n4X5B0do_xpiqZg0vGk9nDur52uKdiD4gha7M8aVXVPEwqXBAsQE1nSWCH2jtshOAg"
 }
