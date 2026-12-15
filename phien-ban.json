@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.97",
+  "version": "2.10.98",
   "date": "2026-12-15",
   "notes": [
-    "Tự gửi báo lỗi cho tác giả để sửa nhanh hơn — chỉ nội dung lỗi, không gửi tin nhắn hay dữ liệu khách; tắt được trong Cài đặt.",
-    "Zalo báo bận (Retry limit) lúc đọc nhóm tắt thông báo: app tự thử lại, không hiện lỗi nữa."
+    "Bản quyền quản lý trên máy chủ của tác giả: theo dõi, gia hạn, khoá từ xa. Mã cũ cần đổi sang mã mới — liên hệ Thuan Hoang (Zalo 0986454568)."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.97.bin",
-  "size": 18198809,
-  "sha256": "41057a5e2774761ed2d7f81a993ad8c0e6fd3f809e46641254ba9645cf4c86d3",
-  "sig": "ZPxsSkLNOSfFbdJXHdf_n4X5B0do_xpiqZg0vGk9nDur52uKdiD4gha7M8aVXVPEwqXBAsQE1nSWCH2jtshOAg"
+  "file": "ban/capnhat-2.10.98.bin",
+  "size": 18203257,
+  "sha256": "24ec0203be18cee9e9199ad86a6b06d6e800d34196cf5be5a2836eb51269218c",
+  "sig": "olUF6S629tW48_5UEZ56GvJYDJlLjqghRYXlcVqEYfrMnCKV638HKoU7MJLVbLAaW09u9g1w7HHmflXXeDScCw"
 }
