@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.98",
+  "version": "2.10.99",
   "date": "2026-12-15",
   "notes": [
-    "Bản quyền quản lý trên máy chủ của tác giả: theo dõi, gia hạn, khoá từ xa. Mã cũ cần đổi sang mã mới — liên hệ Thuan Hoang (Zalo 0986454568)."
+    "WhatsApp: tin người khác sửa giờ cập nhật đúng nội dung mới (kể cả tag tên), hiện chữ \"đã sửa\"."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.98.bin",
-  "size": 18203257,
-  "sha256": "24ec0203be18cee9e9199ad86a6b06d6e800d34196cf5be5a2836eb51269218c",
-  "sig": "olUF6S629tW48_5UEZ56GvJYDJlLjqghRYXlcVqEYfrMnCKV638HKoU7MJLVbLAaW09u9g1w7HHmflXXeDScCw"
+  "file": "ban/capnhat-2.10.99.bin",
+  "size": 18205379,
+  "sha256": "331101bfdde81bd0097397355a82d58f9b560bb0c99a6ad85224301b096d0306",
+  "sig": "KdxkGJuz2snwVhmODg1I7JMj_LR6ypRSHemZBUCxsKC5hHibhSzrY5TXcGrVkDOOYrZ6scFJJEDsynjQDRJ4Aw"
 }
