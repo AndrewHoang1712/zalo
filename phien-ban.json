@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.100",
+  "version": "2.10.101",
   "date": "2026-12-16",
   "notes": [
-    "Copy tin đã tô màu / in đậm trên Zalo rồi dán vào ô soạn: giữ nguyên màu, in đậm, gạch ngang, cỡ chữ như tin gốc."
+    "Gia hạn bản quyền: khi tác giả gia hạn, app tự nhận hạn mới — không cần nhập lại mã.",
+    "Sửa tin kèm tệp (PDF, ảnh…) trên Telegram/WhatsApp: ô sửa hiện sẵn chú thích cũ như app gốc."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.100.bin",
-  "size": 18208404,
-  "sha256": "0a63ea7eada1ba93bfc96f828be2ee3c8ee558f6903156b97575c3ec3e1af76b",
-  "sig": "gsmkrTmOcKmf_yVwJYH2uVqJ58scwGnwS3a-85GzmbfzUO0U4oAJK7Mby63nZu1Y9ch2eqF0f00NjkqiIdniBg"
+  "file": "ban/capnhat-2.10.101.bin",
+  "size": 18208403,
+  "sha256": "b0dd4a499e8dddb592d55a0694bf599ea34741b5c731bf6b7b13ceaa57609ee6",
+  "sig": "LHk0ReNTz952WRYDgdI8Mpf9HR3NaFdmfeg-t4DgIwg9nd0Ba4ZNPCNXFtq8HdXS2oQ8JbeHutUWkuXswN-GCw"
 }
