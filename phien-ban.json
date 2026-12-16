@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.99",
-  "date": "2026-12-15",
+  "version": "2.10.100",
+  "date": "2026-12-16",
   "notes": [
-    "WhatsApp: tin người khác sửa giờ cập nhật đúng nội dung mới (kể cả tag tên), hiện chữ \"đã sửa\"."
+    "Copy tin đã tô màu / in đậm trên Zalo rồi dán vào ô soạn: giữ nguyên màu, in đậm, gạch ngang, cỡ chữ như tin gốc."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.99.bin",
-  "size": 18205379,
-  "sha256": "331101bfdde81bd0097397355a82d58f9b560bb0c99a6ad85224301b096d0306",
-  "sig": "KdxkGJuz2snwVhmODg1I7JMj_LR6ypRSHemZBUCxsKC5hHibhSzrY5TXcGrVkDOOYrZ6scFJJEDsynjQDRJ4Aw"
+  "file": "ban/capnhat-2.10.100.bin",
+  "size": 18208404,
+  "sha256": "0a63ea7eada1ba93bfc96f828be2ee3c8ee558f6903156b97575c3ec3e1af76b",
+  "sig": "gsmkrTmOcKmf_yVwJYH2uVqJ58scwGnwS3a-85GzmbfzUO0U4oAJK7Mby63nZu1Y9ch2eqF0f00NjkqiIdniBg"
 }
