@@ -1,16 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.101",
-  "date": "2026-12-16",
+  "version": "2.10.102",
+  "date": "2026-12-17",
   "notes": [
-    "Gia hạn bản quyền: khi tác giả gia hạn, app tự nhận hạn mới — không cần nhập lại mã.",
-    "Sửa tin kèm tệp (PDF, ảnh…) trên Telegram/WhatsApp: ô sửa hiện sẵn chú thích cũ như app gốc."
+    "Đổi hạn bản quyền (tăng hoặc giảm) trên máy chủ: app tự nhận theo, không cần nhập lại mã.",
+    "Cài đặt → Bản quyền có nút \"Kiểm tra gia hạn\" để nhận hạn mới ngay."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.101.bin",
-  "size": 18208403,
-  "sha256": "b0dd4a499e8dddb592d55a0694bf599ea34741b5c731bf6b7b13ceaa57609ee6",
-  "sig": "LHk0ReNTz952WRYDgdI8Mpf9HR3NaFdmfeg-t4DgIwg9nd0Ba4ZNPCNXFtq8HdXS2oQ8JbeHutUWkuXswN-GCw"
+  "file": "ban/capnhat-2.10.102.bin",
+  "size": 18210626,
+  "sha256": "e1735f9ded57086f2b8748561c8b3b44bcc75c8055d04393df648d3601af0439",
+  "sig": "4PCFM0aU-PNViUgQCG69JU7ErK_FC2QSGEb1KlKf4wsoeYPmPlaeMdc3PTd5j7frL4AiTWBqcJpcAWK4xn05DA"
 }
