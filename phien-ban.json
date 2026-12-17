@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.102",
+  "version": "2.10.103",
   "date": "2026-12-17",
   "notes": [
-    "Đổi hạn bản quyền (tăng hoặc giảm) trên máy chủ: app tự nhận theo, không cần nhập lại mã.",
-    "Cài đặt → Bản quyền có nút \"Kiểm tra gia hạn\" để nhận hạn mới ngay."
+    "Mạng chập chờn / máy vừa mở lại: bản tin sáng và báo về điện thoại tự thử lại sớm hơn; lỗi mạng tạm thời không báo về tác giả nữa."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.102.bin",
-  "size": 18210626,
-  "sha256": "e1735f9ded57086f2b8748561c8b3b44bcc75c8055d04393df648d3601af0439",
-  "sig": "4PCFM0aU-PNViUgQCG69JU7ErK_FC2QSGEb1KlKf4wsoeYPmPlaeMdc3PTd5j7frL4AiTWBqcJpcAWK4xn05DA"
+  "file": "ban/capnhat-2.10.103.bin",
+  "size": 18211998,
+  "sha256": "fbfd7b48535c66a36a41e98b97ee28a9cbbfb30b4b0125354a51793d6c6d1304",
+  "sig": "plpjXoWCtr-xF2X3wDy_pfw6Ll5MYswUfhTdLuXmVHiLZRmhhXx7b_31TWJzaiJ0I8rnr6C6UwNCsFkOljEeCQ"
 }
