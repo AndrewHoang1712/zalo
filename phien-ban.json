@@ -1,17 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.104",
+  "version": "2.10.105",
   "date": "2026-12-22",
   "notes": [
-    "Gõ @ để tag hiện đủ thành viên nhóm (cuộn để xem thêm).",
-    "Tag trong tin có tô màu / ảnh kèm chú thích hiện nổi bật như Zalo.",
-    "Dán ảnh (Ctrl+V) vào ô soạn tin gửi hàng loạt tự thêm vào bước Ảnh."
+    "Gửi hàng loạt: nhiều video trong một bước giờ gom thành 1 nhóm (album) như Zalo — Zalo không nhận thì tự gửi lẻ như cũ."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.104.bin",
-  "size": 18213194,
-  "sha256": "6f0fbf542ae9a943499bb390fd171e0f07435023f83d5131d0a0cb961d30b2c6",
-  "sig": "uBSDrDAsYhj5YskiRsg2gTg6-6O0aD7Zg0NBlgbHwjpMgTDPBHbzwsYl_CqapNZNXdyArDCnHawGxYBen-TACw"
+  "file": "ban/capnhat-2.10.105.bin",
+  "size": 18213279,
+  "sha256": "2134a42da0803e44cce6bcd9c3018ab37cc72e268ee89abcf31355c59d329a0b",
+  "sig": "ZinXDaPy8B7WW7UJim7lqzFIV-31e7BvxYbTrXEvzOlMfgQTOpdOdGpOBmuv6x3PTQAZT0fxGRZ5mhaW4Du1Ag"
 }
