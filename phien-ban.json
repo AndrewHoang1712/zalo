@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.105",
+  "version": "2.10.106",
   "date": "2026-12-22",
   "notes": [
-    "Gửi hàng loạt: nhiều video trong một bước giờ gom thành 1 nhóm (album) như Zalo — Zalo không nhận thì tự gửi lẻ như cũ."
+    "Gửi nhiều video trong một bước: thử gom thành 1 nhóm theo cách Zalo dùng cho video."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.105.bin",
-  "size": 18213279,
-  "sha256": "2134a42da0803e44cce6bcd9c3018ab37cc72e268ee89abcf31355c59d329a0b",
-  "sig": "ZinXDaPy8B7WW7UJim7lqzFIV-31e7BvxYbTrXEvzOlMfgQTOpdOdGpOBmuv6x3PTQAZT0fxGRZ5mhaW4Du1Ag"
+  "file": "ban/capnhat-2.10.106.bin",
+  "size": 18212924,
+  "sha256": "7253d90b5a0156d55eb3943dac546eebd165bfd830444067462a89542a5e6de9",
+  "sig": "kDWJvJp-7nzm_xSlZKo69eA12ijWEAsarF4qbf7oUpn5bsMeT7jPyC7qf0ohCT741Q1cjtN12uHmssc_kCPEAw"
 }
