@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.106",
-  "date": "2026-12-22",
+  "version": "2.10.107",
+  "date": "2026-12-23",
   "notes": [
-    "Gửi nhiều video trong một bước: thử gom thành 1 nhóm theo cách Zalo dùng cho video."
+    "Mở lại máy sau thời gian tắt: tự lấy đủ tin nhắn nhóm Zalo bị lỡ; mở nhóm thì tự lấp chỗ trống tới tin đã có."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.106.bin",
-  "size": 18212924,
-  "sha256": "7253d90b5a0156d55eb3943dac546eebd165bfd830444067462a89542a5e6de9",
-  "sig": "kDWJvJp-7nzm_xSlZKo69eA12ijWEAsarF4qbf7oUpn5bsMeT7jPyC7qf0ohCT741Q1cjtN12uHmssc_kCPEAw"
+  "file": "ban/capnhat-2.10.107.bin",
+  "size": 18215390,
+  "sha256": "9e21495b09f777793c76cb2a3ee48a733e9398cbc2d9f820901d1389100670e9",
+  "sig": "NED77MhKLggfxu3FACrhcbSfDAqkDzLkinR4fkHi0uMM1PWjTJWxTNjwyUV08sULju8dIhsHs8mUurKz5Qw8CQ"
 }
