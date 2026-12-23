@@ -1,15 +1,16 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.108",
+  "version": "2.10.109",
   "date": "2026-12-23",
   "notes": [
-    "Telegram / WhatsApp đang kết nối lại (vừa mở máy, rớt mạng): gửi tin, tệp, thả cảm xúc sẽ chờ kết nối xong rồi gửi, không báo lỗi ngay."
+    "Danh sách tin nhắn tự cập nhật ổn định hơn: vòng cập nhật tự chạy lại nếu bị dừng, quay lại cửa sổ app là làm mới ngay.",
+    "Tổng hợp / Trợ lý: nhóm Zalo lỗi tạm khi lấy tin cũ thì tự thử lại, vài nhóm không đọc được không còn báo lỗi."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.108.bin",
-  "size": 18214898,
-  "sha256": "270952067cf8beade8b33b65c3a9e7ec83d137d79c33918c1b609b0d309456b8",
-  "sig": "kgfAS5-HrvgyB6jrm6uhsHSC2sTcVw3oHBOeNBuHBudjl7p8ribBkXCceMxulIgCmyxuDMOSce68AXCm_p2nDw"
+  "file": "ban/capnhat-2.10.109.bin",
+  "size": 18216642,
+  "sha256": "0518821ba42344df888bf82d5e69d94635e2e0ec3b69faf60c416971710c37e1",
+  "sig": "5eDHLDaT45iEwWlZwXfrrALAytC6Gl7lVk-gBFjXOPC3CI8o2KQK-ZtppQPPhUvKv_NuISdy6bGFMABmPyg-Cw"
 }
