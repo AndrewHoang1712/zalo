@@ -1,15 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.107",
+  "version": "2.10.108",
   "date": "2026-12-23",
   "notes": [
-    "Mở lại máy sau thời gian tắt: tự lấy đủ tin nhắn nhóm Zalo bị lỡ; mở nhóm thì tự lấp chỗ trống tới tin đã có."
+    "Telegram / WhatsApp đang kết nối lại (vừa mở máy, rớt mạng): gửi tin, tệp, thả cảm xúc sẽ chờ kết nối xong rồi gửi, không báo lỗi ngay."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.107.bin",
-  "size": 18215390,
-  "sha256": "9e21495b09f777793c76cb2a3ee48a733e9398cbc2d9f820901d1389100670e9",
-  "sig": "NED77MhKLggfxu3FACrhcbSfDAqkDzLkinR4fkHi0uMM1PWjTJWxTNjwyUV08sULju8dIhsHs8mUurKz5Qw8CQ"
+  "file": "ban/capnhat-2.10.108.bin",
+  "size": 18214898,
+  "sha256": "270952067cf8beade8b33b65c3a9e7ec83d137d79c33918c1b609b0d309456b8",
+  "sig": "kgfAS5-HrvgyB6jrm6uhsHSC2sTcVw3oHBOeNBuHBudjl7p8ribBkXCceMxulIgCmyxuDMOSce68AXCm_p2nDw"
 }
