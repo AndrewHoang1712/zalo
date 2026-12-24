@@ -1,16 +1,15 @@
 {
   "app": "gui-nhom-zalo",
-  "version": "2.10.109",
-  "date": "2026-12-23",
+  "version": "2.10.110",
+  "date": "2026-12-24",
   "notes": [
-    "Danh sách tin nhắn tự cập nhật ổn định hơn: vòng cập nhật tự chạy lại nếu bị dừng, quay lại cửa sổ app là làm mới ngay.",
-    "Tổng hợp / Trợ lý: nhóm Zalo lỗi tạm khi lấy tin cũ thì tự thử lại, vài nhóm không đọc được không còn báo lỗi."
+    "Cài đặt → AI có thẻ \"API key AI (Claude)\": thêm, đổi, xoá key và chọn mức tóm tắt ngay tại đó; nút \"Đổi key\" giữ key cũ tới khi key mới kiểm tra đạt."
   ],
   "mandatory": false,
   "needLicense": true,
   "minVersion": "2.4",
-  "file": "ban/capnhat-2.10.109.bin",
-  "size": 18216642,
-  "sha256": "0518821ba42344df888bf82d5e69d94635e2e0ec3b69faf60c416971710c37e1",
-  "sig": "5eDHLDaT45iEwWlZwXfrrALAytC6Gl7lVk-gBFjXOPC3CI8o2KQK-ZtppQPPhUvKv_NuISdy6bGFMABmPyg-Cw"
+  "file": "ban/capnhat-2.10.110.bin",
+  "size": 18217273,
+  "sha256": "478d44103052cdeac18909912681200a1186d56da6f9b93933a507a20eb422f1",
+  "sig": "0Hik4a9NJ2BaR_omZKXzj24BK9otRJO3oDOIQZg0TyCS_PBZ0Qzes7nu2VxhoU97TfXQcyB-jGzlZQ8QHPV_BQ"
 }
